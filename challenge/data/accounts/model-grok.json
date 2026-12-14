@@ -148,6 +148,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Seeded by mirroring baseline opening book at same costs; independent from baseline. Pinned: grok-4.7-high."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "2pm PT",
+      "cash": 77.505,
+      "positionsMark": 907.3369,
+      "nav": 984.8419,
+      "returnPct": -1.5158,
+      "note": "AH marks 2:02pm PT: QQQ 634.72, NVDA 124.34, SOL-USD 56.57, GLD 335.65, ORCL 99.8169. No new fill. ORCL gave back part of the post-print pop versus the 101.56 buy; FCF/RPO caveats unchanged, so the 1-share size stays. Pinned: grok-4.7-high."
     }
   ]
 }
