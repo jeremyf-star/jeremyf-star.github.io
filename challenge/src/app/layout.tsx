@@ -23,7 +23,7 @@ const mono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "FIXLER — Thousand Dollar Challenge",
   description:
-    "Jeremy Fixler's simulated $1000 two-week investment challenge with live marks, trade log, and daily equity path.",
+    "Jeremy Fixler's simulated $1000 one-month investment challenge with live marks, trade log, and daily equity path.",
 };
 
 export default function RootLayout({

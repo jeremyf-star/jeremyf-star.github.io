@@ -5,7 +5,7 @@
     "startingCapital": 1000.0,
     "currency": "USD",
     "challengeStart": "2026-12-14",
-    "challengeEnd": "2026-12-28",
+    "challengeEnd": "2027-01-14",
     "timezone": "America/Los_Angeles",
     "version": 1,
     "notes": "Simulated portfolio. Marks use Yahoo Finance last/regular market prices. Agents edit this file to trade; see internal/challenge-operator-notes.md"
@@ -50,7 +50,7 @@
       "qty": 0.5,
       "price": 640.57,
       "notional": 320.285,
-      "rationale": "Core tech-beta sleeve for a two-week risk-on window",
+      "rationale": "Core tech-beta sleeve for the month-long risk-on window",
       "venue": "yahoo-last"
     },
     {

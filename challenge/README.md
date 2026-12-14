@@ -1,6 +1,6 @@
 # FIXLER — Thousand Dollar Challenge
 
-Simulated $1000 / ~14-day investment tracker for Jeremy Fixler.
+Simulated $1000 / ~one-month investment tracker for Jeremy Fixler.
 
 ## Run locally
 
