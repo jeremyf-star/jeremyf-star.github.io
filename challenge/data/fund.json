@@ -44,6 +44,30 @@
       "id": "cadence-100",
       "label": "Cadence 100/hr",
       "kind": "cadence"
+    },
+    {
+      "id": "model-opus",
+      "label": "Opus Bakeoff",
+      "kind": "model-bakeoff",
+      "pinnedModel": "claude-opus-5-5-high"
+    },
+    {
+      "id": "model-sonnet",
+      "label": "Sonnet Bakeoff",
+      "kind": "model-bakeoff",
+      "pinnedModel": "claude-sonnet-5-5-high"
+    },
+    {
+      "id": "model-grok",
+      "label": "Grok Bakeoff",
+      "kind": "model-bakeoff",
+      "pinnedModel": "grok-4.7-high"
+    },
+    {
+      "id": "model-gemini",
+      "label": "Gemini Bakeoff",
+      "kind": "model-bakeoff",
+      "pinnedModel": "gemini-4-neon-high"
     }
   ]
 }

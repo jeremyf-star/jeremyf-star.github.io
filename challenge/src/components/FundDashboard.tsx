@@ -74,12 +74,13 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
 
       <header className="topbar">
         <p className="eyebrow">
-          Simulated · 8 accounts · Day {fund.dayNumber} · {daysLeft} days left
+          Simulated · {fund.accounts.length} accounts · Day {fund.dayNumber} ·{" "}
+          {daysLeft} days left
         </p>
         <h1 className="brand">{fund.brand}</h1>
         <p className="tagline">
-          Thousand-dollar sleeves · style trades AH/global when quoteable ·{" "}
-          {fund.challengeStart} → {fund.challengeEnd}
+          Thousand-dollar sleeves · style + model bakeoff AH/global · cadence
+          RTH · {fund.challengeStart} → {fund.challengeEnd}
         </p>
       </header>
 
@@ -88,7 +89,8 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
           <p className="nav-label">Combined NAV</p>
           <p className="nav-value">{formatMoney(fund.totalNav)}</p>
           <p className="nav-return pnl-flat">
-            8 × {formatMoney(fund.startingCapitalPerAccount)} starting capital
+            {fund.accounts.length} ×{" "}
+            {formatMoney(fund.startingCapitalPerAccount)} starting capital
           </p>
         </div>
         <dl className="stat-row">
@@ -114,7 +116,7 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
           </div>
           <div>
             <dt>Hours</dt>
-            <dd className="mono-sm">Style AH/global · Cadence RTH</dd>
+            <dd className="mono-sm">Style/bakeoff AH · Cadence RTH</dd>
           </div>
         </dl>
       </section>
@@ -130,6 +132,7 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
               <tr>
                 <th>Account</th>
                 <th>Kind</th>
+                <th>Model pin</th>
                 <th>Cash</th>
                 <th>Positions</th>
                 <th>NAV</th>
@@ -153,10 +156,15 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
                     </button>
                   </td>
                   <td>
-                    <span className={`kind kind-${a.kind}`}>{a.kind}</span>
+                    <span className={`kind kind-${a.kind}`}>
+                      {kindLabel(a.kind)}
+                    </span>
                     {a.tradesPerHour ? (
                       <span className="asset">{a.tradesPerHour}/hr</span>
                     ) : null}
+                  </td>
+                  <td className="mono-sm model-pin">
+                    {a.pinnedModel ?? "—"}
                   </td>
                   <td className="num">{formatMoney(a.cash)}</td>
                   <td className="num">{formatMoney(a.positionsMark)}</td>
@@ -176,6 +184,11 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
           <h2>{mandate.label}</h2>
           <p>{mandate.summary}</p>
         </div>
+        {mandate.pinnedModel ? (
+          <p className="model-pin-banner">
+            Pinned model · <span className="mono-sm">{mandate.pinnedModel}</span>
+          </p>
+        ) : null}
         {mandate.statusNote ? (
           <p className="status-note">{mandate.statusNote}</p>
         ) : null}
@@ -309,4 +322,9 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
 
 function best(fund: FundView) {
   return fund.accounts.reduce((a, b) => (b.returnPct > a.returnPct ? b : a));
+}
+
+function kindLabel(kind: AccountView["mandate"]["kind"]) {
+  if (kind === "model-bakeoff") return "bakeoff";
+  return kind;
 }

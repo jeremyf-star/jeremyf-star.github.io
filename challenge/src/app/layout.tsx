@@ -21,9 +21,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FIXLER — Eight Account Fund",
+  title: "FIXLER — Multi-Account Fund",
   description:
-    "Jeremy Fixler's simulated Fixler Fund: eight $1000 sleeves with live marks, AH/global style trading, and RTH cadence engines.",
+    "Jeremy Fixler's simulated Fixler Fund: twelve $1000 sleeves including a four-model bakeoff, live marks, AH/global style trading, and RTH cadence engines.",
 };
 
 export default function RootLayout({

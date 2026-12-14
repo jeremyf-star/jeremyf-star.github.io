@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "name": "Gemini Bakeoff",
+    "brand": "FIXLER",
+    "accountId": "model-gemini",
+    "startingCapital": 1000,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Model bakeoff sleeve pinned to gemini-4-neon-high. Opening book mirrors baseline (independent positions — not shared). Only this model may trade."
+  },
+  "mandate": {
+    "id": "model-gemini",
+    "label": "Gemini Bakeoff",
+    "kind": "model-bakeoff",
+    "summary": "Baseline-style discretionary book (QQQ / NVDA / SOL-USD / GLD). Pinned model: gemini-4-neon-high. Only that model may trade this sleeve.",
+    "rthOnly": false,
+    "universe": [
+      "QQQ",
+      "NVDA",
+      "SOL-USD",
+      "GLD"
+    ],
+    "pinnedModel": "gemini-4-neon-high",
+    "statusNote": "Model pin: gemini-4-neon-high — do not trade with any other model."
+  },
+  "cash": 51.015,
+  "positions": [
+    {
+      "symbol": "QQQ",
+      "qty": 0.5,
+      "avgCost": 640.57,
+      "costBasis": 320.285,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 2,
+      "avgCost": 127.53,
+      "costBasis": 255.06,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "SOL-USD",
+      "qty": 3.5,
+      "avgCost": 58.07,
+      "costBasis": 203.245,
+      "assetClass": "crypto"
+    },
+    {
+      "symbol": "GLD",
+      "qty": 0.5,
+      "avgCost": 340.79,
+      "costBasis": 170.395,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:47:00Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 640.57,
+      "notional": 320.285,
+      "rationale": "Gemini bakeoff open — mirror baseline QQQ sleeve (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:47:00Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 2,
+      "price": 127.53,
+      "notional": 255.06,
+      "rationale": "Gemini bakeoff open — mirror baseline NVDA sleeve (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:47:00Z",
+      "symbol": "SOL-USD",
+      "side": "BUY",
+      "qty": 3.5,
+      "price": 58.07,
+      "notional": 203.245,
+      "rationale": "Gemini bakeoff open — mirror baseline SOL-USD sleeve (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T09:47:00Z",
+      "symbol": "GLD",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 340.79,
+      "notional": 170.395,
+      "rationale": "Gemini bakeoff open — mirror baseline GLD hedge (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-gemini"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "bakeoff day-0 open",
+      "cash": 51.015,
+      "positionsMark": 948.985,
+      "nav": 1000,
+      "returnPct": 0,
+      "note": "Seeded by mirroring baseline opening book at same costs; independent from baseline. Pinned: gemini-4-neon-high."
+    }
+  ]
+}
