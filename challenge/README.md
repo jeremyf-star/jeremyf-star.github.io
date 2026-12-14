@@ -28,6 +28,6 @@ npm run dev
 - Fund index: `data/fund.json`
 - Per account: `data/accounts/<id>.json`
 - Quote CLI: `npm run quotes -- SPY,QQQ,NVDA`
-- Cadence (RTH only): `npm run cadence` · dry: `npm run cadence:dry`
+- Cadence runner (RTH rate mandates only): `npm run cadence` · dry: `npm run cadence:dry`
 
-Cadence engines refuse fills outside ~6:30am–1:00pm America/Los_Angeles unless `--force` (ops/testing only).
+Style sleeves may trade AH / pre-market / non-US when quoteable. Cadence engines refuse fills outside ~6:30am–1:00pm America/Los_Angeles unless `--force` (ops/testing only).

@@ -78,7 +78,8 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
         </p>
         <h1 className="brand">{fund.brand}</h1>
         <p className="tagline">
-          Thousand-dollar sleeves · {fund.challengeStart} → {fund.challengeEnd}
+          Thousand-dollar sleeves · style trades AH/global when quoteable ·{" "}
+          {fund.challengeStart} → {fund.challengeEnd}
         </p>
       </header>
 
@@ -112,8 +113,8 @@ export function FundDashboard({ initialFund, initialAccount }: Props) {
             </dd>
           </div>
           <div>
-            <dt>Cadence</dt>
-            <dd className="mono-sm">RTH 6:30a–1p PT</dd>
+            <dt>Hours</dt>
+            <dd className="mono-sm">Style AH/global · Cadence RTH</dd>
           </div>
         </dl>
       </section>

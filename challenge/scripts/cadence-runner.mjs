@@ -2,15 +2,19 @@
 /**
  * RTH cadence runner for Fixler Fund cadence-10 / cadence-25 / cadence-100.
  *
+ * Scope: CADENCE MANDATES ONLY. Style sleeves (baseline, index-only, etc.) may
+ * trade after-hours, pre-market, and non-US venues whenever a public quote
+ * exists — edit those account JSON files directly; do not use this script.
+ *
  * Usage:
  *   node scripts/cadence-runner.mjs              # one tick for all cadence accounts
  *   node scripts/cadence-runner.mjs --account cadence-10
  *   node scripts/cadence-runner.mjs --dry-run
  *   node scripts/cadence-runner.mjs --force      # ignore RTH gate (ops/testing only)
  *
- * Target fills/hour are spread across the hour as micro round-trips on liquid
- * names (SPY, QQQ, NVDA). Outside America/Los_Angeles RTH (~6:30am–1:00pm PT)
- * the script refuses to trade unless --force is set.
+ * Cadence target fills/hour are spread across the hour as micro round-trips on
+ * liquid names (SPY, QQQ, NVDA). Outside America/Los_Angeles RTH
+ * (~6:30am–1:00pm PT) this runner refuses cadence fills unless --force is set.
  */
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -211,7 +215,7 @@ if (!isRth(la) && !force) {
         reason: "outside_rth",
         local: la,
         message:
-          "Cadence engines only trade ~6:30am–1:00pm America/Los_Angeles on weekdays. Use --force only for dry ops tests.",
+          "Cadence mandates only: engines trade ~6:30am–1:00pm America/Los_Angeles on weekdays. Style sleeves may still trade AH/global with a public quote. Use --force only for cadence ops tests.",
       },
       null,
       2,
