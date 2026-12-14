@@ -25,13 +25,13 @@
     ],
     "statusNote": "RTH cadence active — target 10 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 248.1626,
+  "cash": 243.188,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.0648000000000004,
-      "avgCost": 706.0832,
-      "costBasis": 751.8374,
+      "qty": 1.0719000000000005,
+      "avgCost": 706.0472,
+      "costBasis": 756.812,
       "assetClass": "etf"
     }
   ],
@@ -860,6 +860,18 @@
       "qty": 0.0072,
       "price": 701.165,
       "notional": 5.0484,
+      "rationale": "Cadence 10/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t070",
+      "time": "2026-12-14T20:15:38.807Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0071,
+      "price": 700.65,
+      "notional": 4.9746,
       "rationale": "Cadence 10/hr mandate tick — accumulate SPY",
       "venue": "yahoo-last",
       "mandateId": "cadence-10"
