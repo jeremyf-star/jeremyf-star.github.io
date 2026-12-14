@@ -7,12 +7,13 @@
  * exists — edit those account JSON files directly; do not use this script.
  *
  * Usage:
- *   node scripts/cadence-runner.mjs              # one tick for all cadence accounts
+ *   node scripts/cadence-runner.mjs              # ~1 minute of fills (default)
+ *   node scripts/cadence-runner.mjs --minutes 5  # one 5-minute timer slot
  *   node scripts/cadence-runner.mjs --account cadence-10
  *   node scripts/cadence-runner.mjs --dry-run
  *   node scripts/cadence-runner.mjs --force      # ignore RTH gate (ops/testing only)
  *
- * Cadence target fills/hour are spread across the hour as micro round-trips on
+ * Fill count ≈ round(tradesPerHour * minutes / 60) as micro round-trips on
  * liquid names (SPY, QQQ, NVDA). Outside America/Los_Angeles RTH
  * (~6:30am–1:00pm PT) this runner refuses cadence fills unless --force is set.
  */
@@ -26,12 +27,18 @@ const ACCOUNTS_DIR = path.join(DATA, "accounts");
 const CADENCE_IDS = ["cadence-10", "cadence-25", "cadence-100"];
 const UNIVERSE = ["SPY", "QQQ", "NVDA"];
 
-const args = new Set(process.argv.slice(2));
+const argv = process.argv.slice(2);
+const args = new Set(argv);
 const dryRun = args.has("--dry-run");
 const force = args.has("--force");
-const accountArgIdx = process.argv.indexOf("--account");
+const accountArgIdx = argv.indexOf("--account");
 const onlyAccount =
-  accountArgIdx >= 0 ? process.argv[accountArgIdx + 1] : null;
+  accountArgIdx >= 0 ? argv[accountArgIdx + 1] : null;
+const minutesIdx = argv.indexOf("--minutes");
+const slotMinutes = Math.max(
+  1,
+  minutesIdx >= 0 ? Number(argv[minutesIdx + 1]) || 1 : 1,
+);
 
 function r4(n) {
   return Math.round(n * 10000) / 10000;
@@ -134,16 +141,24 @@ function applySell(account, symbol, qty, price, rationale, mandateId, time) {
   return notional;
 }
 
-async function runAccount(accountId, quotes) {
+async function runAccount(accountId, quotes, minutes = slotMinutes) {
   const file = path.join(ACCOUNTS_DIR, `${accountId}.json`);
   const account = JSON.parse(await readFile(file, "utf8"));
   const tph = account.mandate?.tradesPerHour;
   if (!tph) throw new Error(`${accountId} missing tradesPerHour`);
 
-  // One invocation ≈ one minute of the hour → floor(tph/60) minimum 1 buy+sell pair intent
-  // Spread target: generate about tph fills over 60 minutes ⇒ ~tph/60 fills this minute.
-  const fillsThisTick = Math.max(1, Math.round(tph / 60));
-  // Prefer even count so we can round-trip; odd last fill is a tiny buy.
+  // Slot fill count tracks mandate rate: round(tph * minutes / 60).
+  const fillsThisTick = Math.max(0, Math.round((tph * minutes) / 60));
+  if (fillsThisTick === 0) {
+    return {
+      accountId,
+      fillsThisTick: 0,
+      made: 0,
+      cash: account.cash,
+      trades: account.trades.length,
+      skipped: "rate_rounds_to_zero_this_slot",
+    };
+  }
   const time = new Date().toISOString();
   let made = 0;
 
@@ -240,7 +255,7 @@ for (const id of targets) {
 
 console.log(
   JSON.stringify(
-    { ok: true, dryRun, force, local: la, quotes, results },
+    { ok: true, dryRun, force, minutes: slotMinutes, local: la, quotes, results },
     null,
     2,
   ),
