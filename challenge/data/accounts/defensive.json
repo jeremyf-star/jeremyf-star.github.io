@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "name": "Defensive",
+    "brand": "FIXLER",
+    "accountId": "defensive",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Defensive ETF sleeve (TLT/GLD/SCHD/QYLD)."
+  },
+  "mandate": {
+    "id": "defensive",
+    "label": "Defensive",
+    "kind": "style",
+    "summary": "Bonds / gold / dividend / covered-call ETFs. Aim to lose less risk-off.",
+    "rthOnly": false,
+    "universe": [
+      "TLT",
+      "GLD",
+      "SCHD",
+      "QYLD"
+    ]
+  },
+  "cash": 11.35,
+  "positions": [
+    {
+      "symbol": "TLT",
+      "qty": 4.0,
+      "avgCost": 81.78,
+      "costBasis": 327.12,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "GLD",
+      "qty": 1.0,
+      "avgCost": 340.79,
+      "costBasis": 340.79,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "SCHD",
+      "qty": 6.0,
+      "avgCost": 34.02,
+      "costBasis": 204.12,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QYLD",
+      "qty": 7.0,
+      "avgCost": 16.66,
+      "costBasis": 116.62,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "TLT",
+      "side": "BUY",
+      "qty": 4.0,
+      "price": 81.78,
+      "notional": 327.12,
+      "rationale": "Long-duration Treasuries \u2014 risk-off ballast",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "GLD",
+      "side": "BUY",
+      "qty": 1.0,
+      "price": 340.79,
+      "notional": 340.79,
+      "rationale": "Gold hedge for equity drawdowns",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "SCHD",
+      "side": "BUY",
+      "qty": 6.0,
+      "price": 34.02,
+      "notional": 204.12,
+      "rationale": "Quality dividend equity sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "QYLD",
+      "side": "BUY",
+      "qty": 7.0,
+      "price": 16.66,
+      "notional": 116.62,
+      "rationale": "Covered-call Nasdaq income overlay",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 11.35,
+      "positionsMark": 988.65,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Opening defensive book at Fri close quotes (pre-RTH Monday)."
+    }
+  ]
+}

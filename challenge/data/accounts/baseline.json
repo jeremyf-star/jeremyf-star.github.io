@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "name": "Baseline",
+    "brand": "FIXLER",
+    "accountId": "baseline",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Migrated from the original single Fixler book. Control arm."
+  },
+  "mandate": {
+    "id": "baseline",
+    "label": "Baseline",
+    "kind": "style",
+    "summary": "Control arm \u2014 QQQ / NVDA / SOL-USD / GLD. Light rebalance.",
+    "rthOnly": false,
+    "universe": [
+      "QQQ",
+      "NVDA",
+      "SOL-USD",
+      "GLD"
+    ]
+  },
+  "cash": 51.015,
+  "positions": [
+    {
+      "symbol": "QQQ",
+      "qty": 0.5,
+      "avgCost": 640.57,
+      "costBasis": 320.285,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 2.0,
+      "avgCost": 127.53,
+      "costBasis": 255.06,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "SOL-USD",
+      "qty": 3.5,
+      "avgCost": 58.07,
+      "costBasis": 203.245,
+      "assetClass": "crypto"
+    },
+    {
+      "symbol": "GLD",
+      "qty": 0.5,
+      "avgCost": 340.79,
+      "costBasis": 170.395,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 640.57,
+      "notional": 320.285,
+      "rationale": "Core tech-beta sleeve for the month-long risk-on window",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 2.0,
+      "price": 127.53,
+      "notional": 255.06,
+      "rationale": "Concentrated AI semiconductor exposure; liquid single-name swing",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "SOL-USD",
+      "side": "BUY",
+      "qty": 3.5,
+      "price": 58.07,
+      "notional": 203.245,
+      "rationale": "24/7 crypto beta; Solana liquidity for short-horizon moves",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "GLD",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 340.79,
+      "notional": 170.395,
+      "rationale": "Gold ETF hedge against equity/crypto drawdowns",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 51.015,
+      "positionsMark": 948.985,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Migrated original book; funded at last available public quotes (weekend/crypto live)."
+    }
+  ]
+}

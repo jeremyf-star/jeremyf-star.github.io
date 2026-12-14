@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "name": "Crypto Tilt",
+    "brand": "FIXLER",
+    "accountId": "crypto-tilt",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Crypto-heavy sleeve with live 24/7 marks."
+  },
+  "mandate": {
+    "id": "crypto-tilt",
+    "label": "Crypto Tilt",
+    "kind": "style",
+    "summary": "Mostly BTC / ETH / SOL (+ cash). 24/7 marks.",
+    "rthOnly": false,
+    "universe": [
+      "BTC-USD",
+      "ETH-USD",
+      "SOL-USD"
+    ]
+  },
+  "cash": 67.5399,
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "qty": 0.01,
+      "avgCost": 46844.01,
+      "costBasis": 468.4401,
+      "assetClass": "crypto"
+    },
+    {
+      "symbol": "ETH-USD",
+      "qty": 0.2,
+      "avgCost": 1462.4,
+      "costBasis": 292.48,
+      "assetClass": "crypto"
+    },
+    {
+      "symbol": "SOL-USD",
+      "qty": 3.0,
+      "avgCost": 57.18,
+      "costBasis": 171.54,
+      "assetClass": "crypto"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "BTC-USD",
+      "side": "BUY",
+      "qty": 0.01,
+      "price": 46844.01,
+      "notional": 468.4401,
+      "rationale": "Core crypto beta \u2014 Bitcoin",
+      "venue": "yahoo-last",
+      "mandateId": "crypto-tilt"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "ETH-USD",
+      "side": "BUY",
+      "qty": 0.2,
+      "price": 1462.4,
+      "notional": 292.48,
+      "rationale": "Ether sleeve for L1 diversification",
+      "venue": "yahoo-last",
+      "mandateId": "crypto-tilt"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "SOL-USD",
+      "side": "BUY",
+      "qty": 3.0,
+      "price": 57.18,
+      "notional": 171.54,
+      "rationale": "High-beta SOL for 24/7 marks",
+      "venue": "yahoo-last",
+      "mandateId": "crypto-tilt"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 67.5399,
+      "positionsMark": 932.4601,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Opening crypto book at live Yahoo *-USD quotes (overnight)."
+    }
+  ]
+}

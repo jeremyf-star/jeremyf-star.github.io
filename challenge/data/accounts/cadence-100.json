@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "name": "Cadence 100/hr",
+    "brand": "FIXLER",
+    "accountId": "cadence-100",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Cadence sleeve: 100 fills/hour during RTH. Seeded cash-only outside hours."
+  },
+  "mandate": {
+    "id": "cadence-100",
+    "label": "Cadence 100/hr",
+    "kind": "cadence",
+    "summary": "Target 100 trades/hour during US RTH (~6:30am\u20131:00pm PT). Liquid names only.",
+    "rthOnly": true,
+    "tradesPerHour": 100,
+    "universe": [
+      "SPY",
+      "QQQ",
+      "NVDA"
+    ],
+    "statusNote": "Outside RTH \u2014 engine starts next US regular session (Mon ~6:30am PT). No overnight equity fills."
+  },
+  "cash": 1000.0,
+  "positions": [],
+  "trades": [],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 1000.0,
+      "positionsMark": 0.0,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Cash-only seed outside RTH. Cadence engine starts next US regular session (~6:30am PT). Do not fake overnight equity fills."
+    }
+  ]
+}

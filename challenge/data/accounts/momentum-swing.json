@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "name": "Momentum Swing",
+    "brand": "FIXLER",
+    "accountId": "momentum-swing",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Equity-focused momentum / swing sleeve."
+  },
+  "mandate": {
+    "id": "momentum-swing",
+    "label": "Momentum Swing",
+    "kind": "style",
+    "summary": "Liquid single names + sector ETFs; trade on strength/weakness. Higher turnover.",
+    "rthOnly": false,
+    "universe": [
+      "NVDA",
+      "TSLA",
+      "AMD",
+      "XLK",
+      "XLF"
+    ]
+  },
+  "cash": 35.581,
+  "positions": [
+    {
+      "symbol": "NVDA",
+      "qty": 2.0,
+      "avgCost": 127.53,
+      "costBasis": 255.06,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "TSLA",
+      "qty": 1.0,
+      "avgCost": 349.17,
+      "costBasis": 349.17,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "XLK",
+      "qty": 1.5,
+      "avgCost": 156.07,
+      "costBasis": 234.105,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "AMD",
+      "qty": 0.3,
+      "avgCost": 420.28,
+      "costBasis": 126.084,
+      "assetClass": "equity"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 2.0,
+      "price": 127.53,
+      "notional": 255.06,
+      "rationale": "Momentum leader \u2014 AI semiconductor strength",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "qty": 1.0,
+      "price": 349.17,
+      "notional": 349.17,
+      "rationale": "High-beta single-name swing sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "XLK",
+      "side": "BUY",
+      "qty": 1.5,
+      "price": 156.07,
+      "notional": 234.105,
+      "rationale": "Tech sector ETF confirmation of equity momentum",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "AMD",
+      "side": "BUY",
+      "qty": 0.3,
+      "price": 420.28,
+      "notional": 126.084,
+      "rationale": "Secondary chip momentum name",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 35.581,
+      "positionsMark": 964.419,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Opening momentum book at Fri close quotes (pre-RTH Monday)."
+    }
+  ]
+}

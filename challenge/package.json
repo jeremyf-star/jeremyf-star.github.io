@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "quotes": "node scripts/quotes.mjs"
+    "quotes": "node scripts/quotes.mjs",
+    "cadence": "node scripts/cadence-runner.mjs",
+    "cadence:dry": "node scripts/cadence-runner.mjs --dry-run"
   },
   "dependencies": {
     "next": "^16.5.1",

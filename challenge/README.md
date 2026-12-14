@@ -1,6 +1,19 @@
-# FIXLER — Thousand Dollar Challenge
+# FIXLER — Eight Account Fund
 
-Simulated $1000 / ~one-month investment tracker for Jeremy Fixler.
+Simulated Fixler Fund: eight **$1000** sleeves for Jeremy Fixler (through **2027-01-14**).
+
+## Accounts
+
+| Id | Mandate |
+|----|---------|
+| `baseline` | Original book (QQQ / NVDA / SOL-USD / GLD) — control |
+| `index-only` | Broad ETFs only |
+| `momentum-swing` | Liquid single names + sector ETFs |
+| `crypto-tilt` | BTC / ETH / SOL |
+| `defensive` | TLT / GLD / SCHD / QYLD |
+| `cadence-10` | 10 trades/hour during US RTH |
+| `cadence-25` | 25 trades/hour during US RTH |
+| `cadence-100` | 100 trades/hour during US RTH |
 
 ## Run locally
 
@@ -10,18 +23,11 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
 ## Data
 
-Portfolio source of truth: `data/portfolio.json`
+- Fund index: `data/fund.json`
+- Per account: `data/accounts/<id>.json`
+- Quote CLI: `npm run quotes -- SPY,QQQ,NVDA`
+- Cadence (RTH only): `npm run cadence` · dry: `npm run cadence:dry`
 
-- Edit that file to place trades and append daily snapshots
-- The UI mark-to-markets open positions via Yahoo Finance public quotes
-- Operator notes live in the Project store: `internal/challenge-operator-notes.md`
-
-## Scripts
-
-```bash
-npm run quotes -- QQQ,NVDA,SOL-USD,GLD
-```
+Cadence engines refuse fills outside ~6:30am–1:00pm America/Los_Angeles unless `--force` (ops/testing only).

@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "name": "Index Only",
+    "brand": "FIXLER",
+    "accountId": "index-only",
+    "startingCapital": 1000.0,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "ETF-only sleeve. Low turnover."
+  },
+  "mandate": {
+    "id": "index-only",
+    "label": "Index Only",
+    "kind": "style",
+    "summary": "Broad ETFs only (SPY/QQQ/IWM). No single names, no crypto. Low turnover.",
+    "rthOnly": false,
+    "universe": [
+      "SPY",
+      "QQQ",
+      "IWM"
+    ]
+  },
+  "cash": 28.062,
+  "positions": [
+    {
+      "symbol": "SPY",
+      "qty": 0.7,
+      "avgCost": 705.29,
+      "costBasis": 493.703,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QQQ",
+      "qty": 0.5,
+      "avgCost": 640.57,
+      "costBasis": 320.285,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "IWM",
+      "qty": 0.6,
+      "avgCost": 263.25,
+      "costBasis": 157.95,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.7,
+      "price": 705.29,
+      "notional": 493.703,
+      "rationale": "Core S&P 500 beta \u2014 broad market sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 640.57,
+      "notional": 320.285,
+      "rationale": "Nasdaq-100 growth tilt within index-only mandate",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "IWM",
+      "side": "BUY",
+      "qty": 0.6,
+      "price": 263.25,
+      "notional": 157.95,
+      "rationale": "Small-cap diversification via Russell 2000 ETF",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 28.062,
+      "positionsMark": 971.938,
+      "nav": 1000.0,
+      "returnPct": 0.0,
+      "note": "Opening index ETF book at Fri close quotes (pre-RTH Monday)."
+    }
+  ]
+}
