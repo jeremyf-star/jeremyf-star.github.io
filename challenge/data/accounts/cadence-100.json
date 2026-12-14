@@ -3,7 +3,7 @@
     "name": "Cadence 100/hr",
     "brand": "FIXLER",
     "accountId": "cadence-100",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -15,7 +15,7 @@
     "id": "cadence-100",
     "label": "Cadence 100/hr",
     "kind": "cadence",
-    "summary": "Target 100 trades/hour during US RTH (~6:30am\u20131:00pm PT). Liquid names only.",
+    "summary": "Target 100 trades/hour during US RTH (~6:30am–1:00pm PT). Liquid names only.",
     "rthOnly": true,
     "tradesPerHour": 100,
     "universe": [
@@ -23,19 +23,59 @@
       "QQQ",
       "NVDA"
     ],
-    "statusNote": "Outside RTH \u2014 engine starts next US regular session (Mon ~6:30am PT). No overnight equity fills."
+    "statusNote": "RTH cadence active — target 100 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 1000.0,
-  "positions": [],
-  "trades": [],
+  "cash": 960.3652,
+  "positions": [
+    {
+      "symbol": "SPY",
+      "qty": 0.0283,
+      "avgCost": 706.94,
+      "costBasis": 20.0064,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QQQ",
+      "qty": 0.0306,
+      "avgCost": 641.45,
+      "costBasis": 19.6284,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T14:31:00.435Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0283,
+      "price": 706.94,
+      "notional": 20.0064,
+      "rationale": "Cadence 100/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-100"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T14:31:00.435Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.0306,
+      "price": 641.45,
+      "notional": 19.6284,
+      "rationale": "Cadence 100/hr mandate tick — seed QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-100"
+    }
+  ],
   "snapshots": [
     {
       "date": "2026-12-14",
       "label": "day-0 open",
-      "cash": 1000.0,
-      "positionsMark": 0.0,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "cash": 1000,
+      "positionsMark": 0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Cash-only seed outside RTH. Cadence engine starts next US regular session (~6:30am PT). Do not fake overnight equity fills."
     }
   ]
