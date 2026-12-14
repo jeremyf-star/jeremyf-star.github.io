@@ -3,7 +3,7 @@
     "name": "Index Only",
     "brand": "FIXLER",
     "accountId": "index-only",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -56,7 +56,7 @@
       "qty": 0.7,
       "price": 705.29,
       "notional": 493.703,
-      "rationale": "Core S&P 500 beta \u2014 broad market sleeve",
+      "rationale": "Core S&P 500 beta — broad market sleeve",
       "venue": "yahoo-last",
       "mandateId": "index-only"
     },
@@ -91,9 +91,18 @@
       "label": "day-0 open",
       "cash": 28.062,
       "positionsMark": 971.938,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Opening index ETF book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 964.43,
+      "nav": 992.492,
+      "returnPct": -0.7508,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

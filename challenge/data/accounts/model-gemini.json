@@ -198,6 +198,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Seeded by mirroring baseline opening book at same costs; independent from baseline. Pinned: gemini-4-neon-high."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 98.978,
+      "positionsMark": 886.5354,
+      "nav": 985.5134,
+      "returnPct": -1.4487,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

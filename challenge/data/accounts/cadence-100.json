@@ -7476,6 +7476,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Cash-only seed outside RTH. Cadence engine starts next US regular session (~6:30am PT). Do not fake overnight equity fills."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 188.1867,
+      "positionsMark": 804.5224,
+      "nav": 992.7091,
+      "returnPct": -0.7291,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

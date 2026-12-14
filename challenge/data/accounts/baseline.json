@@ -139,6 +139,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Migrated original book; funded at last available public quotes (weekend/crypto live)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 902.773,
+      "nav": 986.823,
+      "returnPct": -1.3177,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

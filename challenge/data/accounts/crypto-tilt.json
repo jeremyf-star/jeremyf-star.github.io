@@ -3,7 +3,7 @@
     "name": "Crypto Tilt",
     "brand": "FIXLER",
     "accountId": "crypto-tilt",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -41,7 +41,7 @@
     },
     {
       "symbol": "SOL-USD",
-      "qty": 3.0,
+      "qty": 3,
       "avgCost": 57.18,
       "costBasis": 171.54,
       "assetClass": "crypto"
@@ -56,7 +56,7 @@
       "qty": 0.01,
       "price": 46844.01,
       "notional": 468.4401,
-      "rationale": "Core crypto beta \u2014 Bitcoin",
+      "rationale": "Core crypto beta — Bitcoin",
       "venue": "yahoo-last",
       "mandateId": "crypto-tilt"
     },
@@ -77,7 +77,7 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "SOL-USD",
       "side": "BUY",
-      "qty": 3.0,
+      "qty": 3,
       "price": 57.18,
       "notional": 171.54,
       "rationale": "High-beta SOL for 24/7 marks",
@@ -91,9 +91,18 @@
       "label": "day-0 open",
       "cash": 67.5399,
       "positionsMark": 932.4601,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Opening crypto book at live Yahoo *-USD quotes (overnight)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 67.5399,
+      "positionsMark": 918.3222,
+      "nav": 985.8621,
+      "returnPct": -1.4138,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

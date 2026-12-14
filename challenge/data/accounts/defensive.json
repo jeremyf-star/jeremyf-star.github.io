@@ -3,7 +3,7 @@
     "name": "Defensive",
     "brand": "FIXLER",
     "accountId": "defensive",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -28,28 +28,28 @@
   "positions": [
     {
       "symbol": "TLT",
-      "qty": 4.0,
+      "qty": 4,
       "avgCost": 81.78,
       "costBasis": 327.12,
       "assetClass": "etf"
     },
     {
       "symbol": "GLD",
-      "qty": 1.0,
+      "qty": 1,
       "avgCost": 340.79,
       "costBasis": 340.79,
       "assetClass": "etf"
     },
     {
       "symbol": "SCHD",
-      "qty": 6.0,
+      "qty": 6,
       "avgCost": 34.02,
       "costBasis": 204.12,
       "assetClass": "etf"
     },
     {
       "symbol": "QYLD",
-      "qty": 7.0,
+      "qty": 7,
       "avgCost": 16.66,
       "costBasis": 116.62,
       "assetClass": "etf"
@@ -61,10 +61,10 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "TLT",
       "side": "BUY",
-      "qty": 4.0,
+      "qty": 4,
       "price": 81.78,
       "notional": 327.12,
-      "rationale": "Long-duration Treasuries \u2014 risk-off ballast",
+      "rationale": "Long-duration Treasuries — risk-off ballast",
       "venue": "yahoo-last",
       "mandateId": "defensive"
     },
@@ -73,7 +73,7 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "GLD",
       "side": "BUY",
-      "qty": 1.0,
+      "qty": 1,
       "price": 340.79,
       "notional": 340.79,
       "rationale": "Gold hedge for equity drawdowns",
@@ -85,7 +85,7 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "SCHD",
       "side": "BUY",
-      "qty": 6.0,
+      "qty": 6,
       "price": 34.02,
       "notional": 204.12,
       "rationale": "Quality dividend equity sleeve",
@@ -97,7 +97,7 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "QYLD",
       "side": "BUY",
-      "qty": 7.0,
+      "qty": 7,
       "price": 16.66,
       "notional": 116.62,
       "rationale": "Covered-call Nasdaq income overlay",
@@ -111,9 +111,18 @@
       "label": "day-0 open",
       "cash": 11.35,
       "positionsMark": 988.65,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Opening defensive book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 983.468,
+      "nav": 994.818,
+      "returnPct": -0.5182,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

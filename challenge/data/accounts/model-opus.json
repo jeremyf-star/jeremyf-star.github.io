@@ -152,6 +152,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Seeded by mirroring baseline opening book at same costs; independent from baseline. Pinned: claude-opus-5-5-high."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 169.429,
+      "positionsMark": 817.903,
+      "nav": 987.332,
+      "returnPct": -1.2668,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }

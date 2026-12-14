@@ -165,6 +165,15 @@
       "nav": 1000,
       "returnPct": 0,
       "note": "Opening momentum book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 988.6259,
+      "nav": 1004.0759,
+      "returnPct": 0.4076,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
     }
   ]
 }
