@@ -23,12 +23,13 @@
       "SOL-USD",
       "GLD",
       "AVGO",
-      "META"
+      "META",
+      "BUG"
     ],
     "pinnedModel": "gemini-4-neon-high",
     "statusNote": "Model pin: gemini-4-neon-high — do not trade with any other model."
   },
-  "cash": 80.318,
+  "cash": 98.978,
   "positions": [
     {
       "symbol": "QQQ",
@@ -36,13 +37,6 @@
       "avgCost": 640.57,
       "costBasis": 320.285,
       "assetClass": "etf"
-    },
-    {
-      "symbol": "NVDA",
-      "qty": 1,
-      "avgCost": 127.53,
-      "costBasis": 127.53,
-      "assetClass": "equity"
     },
     {
       "symbol": "GLD",
@@ -64,6 +58,13 @@
       "avgCost": 687.15,
       "costBasis": 123.687,
       "assetClass": "equity"
+    },
+    {
+      "symbol": "BUG",
+      "qty": 2,
+      "avgCost": 54.705,
+      "costBasis": 109.41,
+      "assetClass": "etf"
     }
   ],
   "trades": [
@@ -161,6 +162,30 @@
       "notional": 123.687,
       "rationale": "Add megacap AI-monetization leader (+23% 3wk) after JPMorgan Top 2027 Pick, Stifel Buy ($765), Muse AI agent EU/Brazil rollout, and lower 2028 capex outlook — insulated from DC financing jitters",
       "venue": "yahoo-premarket",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t009",
+      "time": "2026-12-14T15:02:45Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 128.07,
+      "notional": 128.07,
+      "rationale": "News hook (WaPo Dec 14): Bipartisan senators (led by Warren) urge Commerce Sec. Lutnick to immediately revoke NVIDIA China/SE Asia export licenses & probe exec statements ahead of Thu Senate Banking hearing; exiting remaining 1 sh above cost (+$0.54) as NVDA (+0.4%) sharply lags AVGO/AMD/MU (+3–6%). Retaining indirect NVDA exposure via QQQ.",
+      "venue": "yahoo-rth",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t010",
+      "time": "2026-12-14T15:02:50Z",
+      "symbol": "BUG",
+      "side": "BUY",
+      "qty": 2,
+      "price": 54.705,
+      "notional": 109.41,
+      "rationale": "News-reactive rotation out of NVDA export-control overhang into Global X Cybersecurity ETF (+1.8% RTH, +19% 1m, #2 YTD ETF) — zero China GPU-export risk, secular post-quantum/national-security tailwind; lifting cash buffer to ~9.8% ahead of Oracle earnings tonight and Thu central-bank/Lutnick catalysts.",
+      "venue": "yahoo-rth",
       "mandateId": "model-gemini"
     }
   ],
