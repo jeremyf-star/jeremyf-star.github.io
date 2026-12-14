@@ -25,20 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 388.3291,
+  "cash": 380.6077,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 0.8650999999999998,
-      "avgCost": 706.9097,
-      "costBasis": 611.5476,
+      "qty": 0.8761999999999998,
+      "avgCost": 706.8394,
+      "costBasis": 619.3327,
       "assetClass": "etf"
     },
     {
       "symbol": "QQQ",
-      "qty": 0.0002,
+      "qty": 0.0001,
       "avgCost": 637.15,
-      "costBasis": 0.1275,
+      "costBasis": 0.0638,
       "assetClass": "etf"
     }
   ],
@@ -1155,6 +1155,30 @@
       "qty": 0.0002,
       "price": 635.945,
       "notional": 0.1272,
+      "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t094",
+      "time": "2026-12-14T18:26:06.157Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0111,
+      "price": 701.36,
+      "notional": 7.7851,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t095",
+      "time": "2026-12-14T18:26:06.157Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 636.96,
+      "notional": 0.0637,
       "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
