@@ -26,7 +26,7 @@
     "pinnedModel": "grok-4.7-high",
     "statusNote": "Model pin: grok-4.7-high — do not trade with any other model."
   },
-  "cash": 51.015,
+  "cash": 179.065,
   "positions": [
     {
       "symbol": "QQQ",
@@ -37,9 +37,9 @@
     },
     {
       "symbol": "NVDA",
-      "qty": 2,
+      "qty": 1,
       "avgCost": 127.53,
-      "costBasis": 255.06,
+      "costBasis": 127.53,
       "assetClass": "equity"
     },
     {
@@ -103,6 +103,18 @@
       "price": 340.79,
       "notional": 170.395,
       "rationale": "Grok bakeoff open — mirror baseline GLD hedge (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-grok"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T15:02:50Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 128.05,
+      "notional": 128.05,
+      "rationale": "grok-4.7-high: NEWS — WaPo: bipartisan senators urge Commerce to crack down on NVIDIA AI chip exports (China/SE Asia); NQ turned negative on the story. NVDA opened 128.04, spiked to 129.49, then flushed through Friday's 127.53 close to 127.33 while QQQ held its open and is about +1.1%. Halve single-name export-control risk (2→1); keep 1 share plus QQQ. Cash stays dry — an urge, not a final rule, and crypto is still soft. Realized +$0.52 vs 127.53 cost.",
       "venue": "yahoo-last",
       "mandateId": "model-grok"
     }
