@@ -3,7 +3,7 @@
     "name": "Momentum Swing",
     "brand": "FIXLER",
     "accountId": "momentum-swing",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -22,21 +22,23 @@
       "TSLA",
       "AMD",
       "XLK",
-      "XLF"
-    ]
+      "XLF",
+      "ORCL"
+    ],
+    "statusNote": "ORCL AMC AI-infra earnings print — initiated ORCL into close/AH."
   },
-  "cash": 163.386,
+  "cash": 15.036,
   "positions": [
     {
       "symbol": "NVDA",
-      "qty": 1.0,
+      "qty": 1,
       "avgCost": 127.53,
       "costBasis": 127.53,
       "assetClass": "equity"
     },
     {
       "symbol": "TSLA",
-      "qty": 1.0,
+      "qty": 1,
       "avgCost": 349.17,
       "costBasis": 349.17,
       "assetClass": "equity"
@@ -54,6 +56,13 @@
       "avgCost": 420.28,
       "costBasis": 126.084,
       "assetClass": "equity"
+    },
+    {
+      "symbol": "ORCL",
+      "qty": 1.5,
+      "avgCost": 98.9,
+      "costBasis": 148.35,
+      "assetClass": "equity"
     }
   ],
   "trades": [
@@ -62,10 +71,10 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "NVDA",
       "side": "BUY",
-      "qty": 2.0,
+      "qty": 2,
       "price": 127.53,
       "notional": 255.06,
-      "rationale": "Momentum leader \u2014 AI semiconductor strength",
+      "rationale": "Momentum leader — AI semiconductor strength",
       "venue": "yahoo-last",
       "mandateId": "momentum-swing"
     },
@@ -74,7 +83,7 @@
       "time": "2026-12-14T09:35:00Z",
       "symbol": "TSLA",
       "side": "BUY",
-      "qty": 1.0,
+      "qty": 1,
       "price": 349.17,
       "notional": 349.17,
       "rationale": "High-beta single-name swing sleeve",
@@ -110,10 +119,22 @@
       "time": "2026-12-14T15:02:04Z",
       "symbol": "NVDA",
       "side": "SELL",
-      "qty": 1.0,
+      "qty": 1,
       "price": 127.805,
       "notional": 127.805,
-      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative \u2014 trim NVDA (momentum sleeve; keep TSLA on FSD China strength)",
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative — trim NVDA (momentum sleeve; keep TSLA on FSD China strength)",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t006",
+      "time": "2026-12-14T21:01:36.766Z",
+      "symbol": "ORCL",
+      "side": "BUY",
+      "qty": 1.5,
+      "price": 98.9,
+      "notional": 148.35,
+      "rationale": "ORCL reports AMC: cloud/infra growth + data-center financing + cash-flow read on $90B FY27 AI target; shares bid into close — initiate liquid single-name ORCL in momentum sleeve (AH/public quote OK).",
       "venue": "yahoo-last",
       "mandateId": "momentum-swing"
     }
@@ -124,8 +145,8 @@
       "label": "day-0 open",
       "cash": 35.581,
       "positionsMark": 964.419,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Opening momentum book at Fri close quotes (pre-RTH Monday)."
     }
   ]
