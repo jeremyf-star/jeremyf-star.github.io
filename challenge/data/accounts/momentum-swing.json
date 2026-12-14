@@ -25,13 +25,13 @@
       "XLF"
     ]
   },
-  "cash": 35.581,
+  "cash": 163.386,
   "positions": [
     {
       "symbol": "NVDA",
-      "qty": 2.0,
+      "qty": 1.0,
       "avgCost": 127.53,
-      "costBasis": 255.06,
+      "costBasis": 127.53,
       "assetClass": "equity"
     },
     {
@@ -102,6 +102,18 @@
       "price": 420.28,
       "notional": 126.084,
       "rationale": "Secondary chip momentum name",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T15:02:04Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1.0,
+      "price": 127.805,
+      "notional": 127.805,
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative \u2014 trim NVDA (momentum sleeve; keep TSLA on FSD China strength)",
       "venue": "yahoo-last",
       "mandateId": "momentum-swing"
     }

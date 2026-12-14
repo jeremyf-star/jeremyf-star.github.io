@@ -24,7 +24,7 @@
       "GLD"
     ]
   },
-  "cash": 51.015,
+  "cash": 178.82,
   "positions": [
     {
       "symbol": "QQQ",
@@ -35,9 +35,9 @@
     },
     {
       "symbol": "NVDA",
-      "qty": 2.0,
+      "qty": 1.0,
       "avgCost": 127.53,
-      "costBasis": 255.06,
+      "costBasis": 127.53,
       "assetClass": "equity"
     },
     {
@@ -101,6 +101,18 @@
       "price": 340.79,
       "notional": 170.395,
       "rationale": "Gold ETF hedge against equity/crypto drawdowns",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T15:02:04Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1.0,
+      "price": 127.805,
+      "notional": 127.805,
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative \u2014 trim NVDA (baseline control sleeve)",
       "venue": "yahoo-last",
       "mandateId": "baseline"
     }
