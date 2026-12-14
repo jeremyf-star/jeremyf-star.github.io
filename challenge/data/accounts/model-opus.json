@@ -26,7 +26,7 @@
     "pinnedModel": "claude-opus-5-5-high",
     "statusNote": "Model pin: claude-opus-5-5-high — do not trade with any other model."
   },
-  "cash": 51.015,
+  "cash": 136.875,
   "positions": [
     {
       "symbol": "QQQ",
@@ -44,9 +44,9 @@
     },
     {
       "symbol": "SOL-USD",
-      "qty": 3.5,
+      "qty": 2,
       "avgCost": 58.07,
-      "costBasis": 203.245,
+      "costBasis": 116.14,
       "assetClass": "crypto"
     },
     {
@@ -103,6 +103,18 @@
       "price": 340.79,
       "notional": 170.395,
       "rationale": "Opus bakeoff open — mirror baseline GLD hedge (independent book)",
+      "venue": "yahoo-last",
+      "mandateId": "model-opus"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T09:52:52Z",
+      "symbol": "SOL-USD",
+      "side": "SELL",
+      "qty": 1.5,
+      "price": 57.24,
+      "notional": 85.86,
+      "rationale": "claude-opus-5-5-high: trim SOL 3.5→2.0 overnight. News: Fed hiked for the 2nd time this year with more hikes priced; ECB/BoE/BoJ expected to hike this week; BTC extending weekend slide; crypto Fear & Greed at 6; SOL -7.9% on the week, below 7d/30d MAs, Hylo exploit on Solana. Rate-hike regime is a headwind for high-beta crypto. Keeping 2 SOL in case extreme fear marks a low. Cash is dry powder for Oracle earnings (Mon AH) / PPI. Realized -$1.25 vs 58.07 cost.",
       "venue": "yahoo-last",
       "mandateId": "model-opus"
     }
