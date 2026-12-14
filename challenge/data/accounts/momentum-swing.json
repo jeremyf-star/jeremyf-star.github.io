@@ -25,9 +25,9 @@
       "XLF",
       "ORCL"
     ],
-    "statusNote": "ORCL AMC AI-infra earnings print — initiated ORCL into close/AH."
+    "statusNote": "ORCL AMC beat — added ORCL; exited AMD."
   },
-  "cash": 15.036,
+  "cash": 15.45,
   "positions": [
     {
       "symbol": "NVDA",
@@ -51,17 +51,10 @@
       "assetClass": "etf"
     },
     {
-      "symbol": "AMD",
-      "qty": 0.3,
-      "avgCost": 420.28,
-      "costBasis": 126.084,
-      "assetClass": "equity"
-    },
-    {
       "symbol": "ORCL",
-      "qty": 1.5,
-      "avgCost": 98.9,
-      "costBasis": 148.35,
+      "qty": 2.7,
+      "avgCost": 100.18,
+      "costBasis": 270.486,
       "assetClass": "equity"
     }
   ],
@@ -135,6 +128,30 @@
       "price": 98.9,
       "notional": 148.35,
       "rationale": "ORCL reports AMC: cloud/infra growth + data-center financing + cash-flow read on $90B FY27 AI target; shares bid into close — initiate liquid single-name ORCL in momentum sleeve (AH/public quote OK).",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t007",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "AMD",
+      "side": "SELL",
+      "qty": 0.3,
+      "price": 408.5,
+      "notional": 122.55,
+      "rationale": "ORCL AMC beat confirmation: rotate lagging AMD into ORCL — AI infra demand print (cloud +80%, IaaS +146%, raised guides) outweighs FCF/RPO noise in AH bid.",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t008",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "ORCL",
+      "side": "BUY",
+      "qty": 1.2,
+      "price": 101.78,
+      "notional": 122.136,
+      "rationale": "ORCL AMC: Adj EPS $2.04 vs $1.89, rev $22.09B (+38% y/y), cloud +80%/IaaS +146%, Q3 guide above Street; AH ~$101.8 — add to existing ORCL long on print.",
       "venue": "yahoo-last",
       "mandateId": "momentum-swing"
     }

@@ -3,7 +3,7 @@
     "name": "Baseline",
     "brand": "FIXLER",
     "accountId": "baseline",
-    "startingCapital": 1000.0,
+    "startingCapital": 1000,
     "currency": "USD",
     "challengeStart": "2026-12-14",
     "challengeEnd": "2027-01-14",
@@ -15,27 +15,28 @@
     "id": "baseline",
     "label": "Baseline",
     "kind": "style",
-    "summary": "Control arm \u2014 QQQ / NVDA / SOL-USD / GLD. Light rebalance.",
+    "summary": "Control arm — QQQ / NVDA / SOL-USD / GLD. Light rebalance.",
     "rthOnly": false,
     "universe": [
       "QQQ",
       "NVDA",
       "SOL-USD",
       "GLD"
-    ]
+    ],
+    "statusNote": "ORCL AMC print — added QQQ AI/cloud proxy."
   },
-  "cash": 178.82,
+  "cash": 84.05,
   "positions": [
     {
       "symbol": "QQQ",
-      "qty": 0.5,
-      "avgCost": 640.57,
-      "costBasis": 320.285,
+      "qty": 0.65,
+      "avgCost": 638.5462,
+      "costBasis": 415.055,
       "assetClass": "etf"
     },
     {
       "symbol": "NVDA",
-      "qty": 1.0,
+      "qty": 1,
       "avgCost": 127.53,
       "costBasis": 127.53,
       "assetClass": "equity"
@@ -73,7 +74,7 @@
       "time": "2026-12-14T07:15:00Z",
       "symbol": "NVDA",
       "side": "BUY",
-      "qty": 2.0,
+      "qty": 2,
       "price": 127.53,
       "notional": 255.06,
       "rationale": "Concentrated AI semiconductor exposure; liquid single-name swing",
@@ -109,10 +110,22 @@
       "time": "2026-12-14T15:02:04Z",
       "symbol": "NVDA",
       "side": "SELL",
-      "qty": 1.0,
+      "qty": 1,
       "price": 127.805,
       "notional": 127.805,
-      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative \u2014 trim NVDA (baseline control sleeve)",
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative — trim NVDA (baseline control sleeve)",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t006",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.15,
+      "price": 631.8,
+      "notional": 94.77,
+      "rationale": "ORCL AMC AI-infra beat (cloud/IaaS blowout, raised guides) — add QQQ as baseline AI/cloud proxy (ORCL outside mandate universe).",
       "venue": "yahoo-last",
       "mandateId": "baseline"
     }
@@ -123,8 +136,8 @@
       "label": "day-0 open",
       "cash": 51.015,
       "positionsMark": 948.985,
-      "nav": 1000.0,
-      "returnPct": 0.0,
+      "nav": 1000,
+      "returnPct": 0,
       "note": "Migrated original book; funded at last available public quotes (weekend/crypto live)."
     }
   ]
