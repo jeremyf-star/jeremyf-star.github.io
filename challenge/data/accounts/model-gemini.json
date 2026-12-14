@@ -21,12 +21,14 @@
       "QQQ",
       "NVDA",
       "SOL-USD",
-      "GLD"
+      "GLD",
+      "AVGO",
+      "META"
     ],
     "pinnedModel": "gemini-4-neon-high",
     "statusNote": "Model pin: gemini-4-neon-high — do not trade with any other model."
   },
-  "cash": 51.015,
+  "cash": 80.318,
   "positions": [
     {
       "symbol": "QQQ",
@@ -37,17 +39,10 @@
     },
     {
       "symbol": "NVDA",
-      "qty": 2,
+      "qty": 1,
       "avgCost": 127.53,
-      "costBasis": 255.06,
+      "costBasis": 127.53,
       "assetClass": "equity"
-    },
-    {
-      "symbol": "SOL-USD",
-      "qty": 3.5,
-      "avgCost": 58.07,
-      "costBasis": 203.245,
-      "assetClass": "crypto"
     },
     {
       "symbol": "GLD",
@@ -55,6 +50,20 @@
       "avgCost": 340.79,
       "costBasis": 170.395,
       "assetClass": "etf"
+    },
+    {
+      "symbol": "AVGO",
+      "qty": 0.5,
+      "avgCost": 351,
+      "costBasis": 175.5,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "META",
+      "qty": 0.18,
+      "avgCost": 687.15,
+      "costBasis": 123.687,
+      "assetClass": "equity"
     }
   ],
   "trades": [
@@ -104,6 +113,54 @@
       "notional": 170.395,
       "rationale": "Gemini bakeoff open — mirror baseline GLD hedge (independent book)",
       "venue": "yahoo-last",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T09:55:00Z",
+      "symbol": "SOL-USD",
+      "side": "SELL",
+      "qty": 3.5,
+      "price": 57.18,
+      "notional": 200.13,
+      "rationale": "Full exit SOL-USD (-30% 1m, spot ETF outflows, NSA post-quantum advisory) ahead of global central-bank hike week (ECB/BoE/BoJ hikes Thu-Fri after Fed +25bp) and DXY near 21m highs (105.7)",
+      "venue": "yahoo-live",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t006",
+      "time": "2026-12-14T09:55:05Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 128.36,
+      "notional": 128.36,
+      "rationale": "Trim half NVDA into +0.7% pre-market bounce ahead of Commerce Sec. Lutnick Congressional testimony on chip export controls (Thu), Oracle earnings (tonight), and Dec 9 10-Q risks (Megaspeed subpoena, Nscale DC pause)",
+      "venue": "yahoo-premarket",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t007",
+      "time": "2026-12-14T09:55:10Z",
+      "symbol": "AVGO",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 351,
+      "notional": 175.5,
+      "rationale": "Rotate AI silicon exposure from NVDA to Broadcom after Q4 beat ($35.4B rev, +97% YoY), Q1 $38.7B guide, and FY27 AI chip revenue outlook raised to $125B on custom XPU/TPU demand",
+      "venue": "yahoo-premarket",
+      "mandateId": "model-gemini"
+    },
+    {
+      "id": "t008",
+      "time": "2026-12-14T09:55:15Z",
+      "symbol": "META",
+      "side": "BUY",
+      "qty": 0.18,
+      "price": 687.15,
+      "notional": 123.687,
+      "rationale": "Add megacap AI-monetization leader (+23% 3wk) after JPMorgan Top 2027 Pick, Stifel Buy ($765), Muse AI agent EU/Brazil rollout, and lower 2028 capex outlook — insulated from DC financing jitters",
+      "venue": "yahoo-premarket",
       "mandateId": "model-gemini"
     }
   ],
