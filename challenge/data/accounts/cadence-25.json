@@ -25,20 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 0.282,
+  "cash": 1.4529,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.414,
-      "avgCost": 701.9952,
-      "costBasis": 992.6212,
+      "qty": 1.4175,
+      "avgCost": 701.9402,
+      "costBasis": 995.0003,
       "assetClass": "etf"
     },
     {
       "symbol": "QQQ",
-      "qty": 0.0075,
+      "qty": 0.0018,
       "avgCost": 631.695,
-      "costBasis": 4.7377,
+      "costBasis": 1.1371,
       "assetClass": "etf"
     }
   ],
@@ -4648,6 +4648,54 @@
       "price": 631.695,
       "notional": 4.7377,
       "rationale": "Cadence 25/hr mandate tick — seed QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t385",
+      "time": "2026-12-15T20:50:19.137Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0038,
+      "price": 629.44,
+      "notional": 2.3919,
+      "rationale": "Cadence 25/hr — recycle QQQ to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t386",
+      "time": "2026-12-15T20:50:19.137Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0033,
+      "price": 690.545,
+      "notional": 2.2788,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t387",
+      "time": "2026-12-15T20:50:19.137Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0068,
+      "price": 690.545,
+      "notional": 4.6957,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t388",
+      "time": "2026-12-15T20:50:19.137Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0019,
+      "price": 629.44,
+      "notional": 1.1959,
+      "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
     }
