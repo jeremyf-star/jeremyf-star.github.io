@@ -25,13 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 0.3069,
+  "cash": 0.2734,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.4207999999999998,
-      "avgCost": 703.5464,
-      "costBasis": 999.5987,
+      "qty": 1.414,
+      "avgCost": 703.5023,
+      "costBasis": 994.7522,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QQQ",
+      "qty": 0.0075,
+      "avgCost": 634.11,
+      "costBasis": 4.7558,
       "assetClass": "etf"
     }
   ],
@@ -2961,6 +2968,54 @@
       "price": 633.37,
       "notional": 0.0633,
       "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t245",
+      "time": "2026-12-15T18:05:29.232Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0068,
+      "price": 694.461,
+      "notional": 4.7223,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t246",
+      "time": "2026-12-15T18:05:29.232Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0069,
+      "price": 694.461,
+      "notional": 4.7918,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t247",
+      "time": "2026-12-15T18:05:29.232Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0069,
+      "price": 694.461,
+      "notional": 4.7918,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t248",
+      "time": "2026-12-15T18:05:29.232Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.0075,
+      "price": 634.11,
+      "notional": 4.7558,
+      "rationale": "Cadence 25/hr mandate tick — seed QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
     }
