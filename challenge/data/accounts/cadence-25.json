@@ -25,20 +25,13 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 0.4577,
+  "cash": 0.3069,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.4204,
-      "avgCost": 703.5946,
-      "costBasis": 999.3858,
-      "assetClass": "etf"
-    },
-    {
-      "symbol": "QQQ",
-      "qty": 0.0002,
-      "avgCost": 632.03,
-      "costBasis": 0.1264,
+      "qty": 1.4207999999999998,
+      "avgCost": 703.5464,
+      "costBasis": 999.5987,
       "assetClass": "etf"
     }
   ],
@@ -2919,6 +2912,54 @@
       "qty": 0.0002,
       "price": 631.78,
       "notional": 0.1264,
+      "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t241",
+      "time": "2026-12-15T18:00:54.573Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 633.37,
+      "notional": 0.0633,
+      "rationale": "Cadence 25/hr — recycle QQQ to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t242",
+      "time": "2026-12-15T18:00:54.573Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0064,
+      "price": 693.51,
+      "notional": 4.4385,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t243",
+      "time": "2026-12-15T18:00:54.573Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0068,
+      "price": 693.51,
+      "notional": 4.7159,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t244",
+      "time": "2026-12-15T18:00:54.573Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 633.37,
+      "notional": 0.0633,
       "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
