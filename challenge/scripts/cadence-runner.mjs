@@ -141,6 +141,95 @@ function applySell(account, symbol, qty, price, rationale, mandateId, time) {
   return notional;
 }
 
+/** Sell micro slices so a planned BUY can clear — prefer recycle over idle skips. */
+function recycleForCash(
+  account,
+  needCash,
+  quotes,
+  buySymbol,
+  mandateId,
+  time,
+  tph,
+) {
+  let recycled = 0;
+  // Prefer freeing cash from names other than the BUY target first.
+  const order = [
+    ...UNIVERSE.filter((s) => s !== buySymbol),
+    buySymbol,
+  ];
+  for (const sym of order) {
+    if (account.cash + 1e-9 >= needCash) break;
+    const pos = account.positions.find((p) => p.symbol === sym);
+    if (!pos || pos.qty <= 1e-9) continue;
+    const price = quotes[sym];
+    if (typeof price !== "number" || price <= 0) continue;
+    const shortfall = Math.max(0, needCash - account.cash);
+    // Micro slice: cover shortfall, but never more than half the lot.
+    const qtyNeeded = r4(Math.max(0.001, shortfall / price));
+    const sellQty = r4(Math.min(qtyNeeded, pos.qty * 0.5, pos.qty));
+    if (sellQty <= 0) continue;
+    const ok = applySell(
+      account,
+      sym,
+      sellQty,
+      price,
+      `Cadence ${tph}/hr — recycle ${sym} to fund fills`,
+      mandateId,
+      time,
+    );
+    if (ok != null) recycled += 1;
+  }
+  return recycled;
+}
+
+function tryBuyWithRecycle(
+  account,
+  symbol,
+  qty,
+  price,
+  quotes,
+  rationale,
+  mandateId,
+  time,
+  tph,
+) {
+  let made = 0;
+  let ok = applyBuy(account, symbol, qty, price, rationale, mandateId, time);
+  if (ok != null) return { made: 1, bought: true };
+
+  const need = r4(qty * price);
+  const recycled = recycleForCash(
+    account,
+    need,
+    quotes,
+    symbol,
+    mandateId,
+    time,
+    tph,
+  );
+  made += recycled;
+
+  // Re-size to whatever cash we freed (still micro).
+  const fundedNotional = Math.min(
+    25,
+    Math.max(Math.min(5, account.cash * 0.95), account.cash * 0.02),
+  );
+  const retryQty = r4(Math.max(0.001, fundedNotional / price));
+  if (account.cash + 1e-9 >= r4(retryQty * price)) {
+    ok = applyBuy(
+      account,
+      symbol,
+      retryQty,
+      price,
+      rationale,
+      mandateId,
+      time,
+    );
+    if (ok != null) made += 1;
+  }
+  return { made, bought: ok != null };
+}
+
 async function runAccount(accountId, quotes, minutes = slotMinutes) {
   const file = path.join(ACCOUNTS_DIR, `${accountId}.json`);
   const account = JSON.parse(await readFile(file, "utf8"));
@@ -171,16 +260,18 @@ async function runAccount(accountId, quotes, minutes = slotMinutes) {
     const mandateId = account.mandate.id;
 
     if (i % 2 === 0) {
-      const ok = applyBuy(
+      const result = tryBuyWithRecycle(
         account,
         symbol,
         qty,
         price,
+        quotes,
         `Cadence ${tph}/hr mandate tick — accumulate ${symbol}`,
         mandateId,
         time,
+        tph,
       );
-      if (ok != null) made += 1;
+      made += result.made;
     } else {
       const pos = account.positions.find((p) => p.symbol === symbol);
       const sellQty = pos ? Math.min(qty, r4(pos.qty * 0.5 || qty)) : 0;
@@ -196,16 +287,18 @@ async function runAccount(accountId, quotes, minutes = slotMinutes) {
         );
         if (ok != null) made += 1;
       } else {
-        const ok = applyBuy(
+        const result = tryBuyWithRecycle(
           account,
           symbol,
           qty,
           price,
+          quotes,
           `Cadence ${tph}/hr mandate tick — seed ${symbol}`,
           mandateId,
           time,
+          tph,
         );
-        if (ok != null) made += 1;
+        made += result.made;
       }
     }
   }
