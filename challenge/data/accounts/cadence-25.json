@@ -25,20 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 0.3183,
+  "cash": 0.2812,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.4206999999999999,
-      "avgCost": 702.7467,
-      "costBasis": 998.3922,
+      "qty": 1.414,
+      "avgCost": 702.7062,
+      "costBasis": 993.6266,
       "assetClass": "etf"
     },
     {
       "symbol": "QQQ",
-      "qty": 0.0001,
-      "avgCost": 630.67,
-      "costBasis": 0.0631,
+      "qty": 0.0075,
+      "avgCost": 633.74,
+      "costBasis": 4.7531,
       "assetClass": "etf"
     }
   ],
@@ -3772,6 +3772,66 @@
       "price": 633.06,
       "notional": 0.0633,
       "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t312",
+      "time": "2026-12-15T19:25:25.337Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 633.74,
+      "notional": 0.0634,
+      "rationale": "Cadence 25/hr — recycle QQQ to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t313",
+      "time": "2026-12-15T19:25:25.337Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0067,
+      "price": 694.42,
+      "notional": 4.6526,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t314",
+      "time": "2026-12-15T19:25:25.337Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0069,
+      "price": 694.42,
+      "notional": 4.7915,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t315",
+      "time": "2026-12-15T19:25:25.337Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0069,
+      "price": 694.42,
+      "notional": 4.7915,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t316",
+      "time": "2026-12-15T19:25:25.337Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.0075,
+      "price": 633.74,
+      "notional": 4.7531,
+      "rationale": "Cadence 25/hr mandate tick — seed QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
     }
