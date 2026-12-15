@@ -25,20 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 25 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 1.4584,
+  "cash": 0.5407,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.4175,
-      "avgCost": 702.4891,
-      "costBasis": 995.7783,
+      "qty": 1.4201,
+      "avgCost": 702.4432,
+      "costBasis": 997.5396,
       "assetClass": "etf"
     },
     {
       "symbol": "QQQ",
-      "qty": 0.0018,
+      "qty": 0.0004,
       "avgCost": 632.59,
-      "costBasis": 1.1387,
+      "costBasis": 0.2531,
       "assetClass": "etf"
     }
   ],
@@ -4083,6 +4083,54 @@
       "qty": 0.0019,
       "price": 632.272,
       "notional": 1.2013,
+      "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t338",
+      "time": "2026-12-15T19:55:26.798Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0009,
+      "price": 631.52,
+      "notional": 0.5684,
+      "rationale": "Cadence 25/hr — recycle QQQ to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t339",
+      "time": "2026-12-15T19:55:26.798Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0043,
+      "price": 693.04,
+      "notional": 2.9801,
+      "rationale": "Cadence 25/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t340",
+      "time": "2026-12-15T19:55:26.798Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0069,
+      "price": 693.04,
+      "notional": 4.782,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t341",
+      "time": "2026-12-15T19:55:26.798Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0005,
+      "price": 631.52,
+      "notional": 0.3158,
       "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
