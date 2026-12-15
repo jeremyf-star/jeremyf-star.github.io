@@ -161,6 +161,15 @@
       "nav": 987.332,
       "returnPct": -1.2668,
       "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 169.429,
+      "positionsMark": 806.7695,
+      "nav": 976.1985,
+      "returnPct": -2.3802,
+      "note": "Day-1 14:00 PT mark. Opus/Sonnet/Gemini static (blocked — no proxy). model-grok: hold (ORCL thesis intact at 108.32 vs 101.56 entry; NVDA already halved on export news; no new fill)."
     }
   ]
 }

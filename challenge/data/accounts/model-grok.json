@@ -157,6 +157,15 @@
       "nav": 984.8419,
       "returnPct": -1.5158,
       "note": "AH marks 2:02pm PT: QQQ 634.72, NVDA 124.34, SOL-USD 56.57, GLD 335.65, ORCL 99.8169. No new fill. ORCL gave back part of the post-print pop versus the 101.56 buy; FCF/RPO caveats unchanged, so the 1-share size stays. Pinned: grok-4.7-high."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 77.505,
+      "positionsMark": 904.165,
+      "nav": 981.67,
+      "returnPct": -1.833,
+      "note": "Day-1 14:00 PT mark. grok-4.7-high: HOLD — ORCL 1 @108.32 (+6.7% vs 101.56 AMC entry) keeps AI-infra exposure; FCF/RPO caveats unchanged so no add. NVDA China-shipment suspension is continuation of yesterday's export crackdown (already 2→1); keep last share + QQQ. Cash $77.51 dry for a meaningful GLD add without selling. No fill."
     }
   ]
 }

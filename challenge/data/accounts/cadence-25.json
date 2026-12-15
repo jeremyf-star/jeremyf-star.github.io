@@ -4766,6 +4766,15 @@
       "nav": 993.4104,
       "returnPct": -0.659,
       "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 0.5388,
+      "positionsMark": 978.0889,
+      "nav": 978.6277,
+      "returnPct": -2.1372,
+      "note": "Day-1 14:00 PT mark. Cadence RTH complete (~6:30–13:00 PT); marks only — no cadence fills this pass."
     }
   ]
 }

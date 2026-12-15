@@ -148,6 +148,15 @@
       "nav": 986.823,
       "returnPct": -1.3177,
       "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 889.8245,
+      "nav": 973.8745,
+      "returnPct": -2.6125,
+      "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
     }
   ]
 }
