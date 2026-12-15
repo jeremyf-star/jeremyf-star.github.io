@@ -30,8 +30,8 @@
     {
       "symbol": "SPY",
       "qty": 1.4208999999999998,
-      "avgCost": 703.5102,
-      "costBasis": 999.6176,
+      "avgCost": 703.4673,
+      "costBasis": 999.5567,
       "assetClass": "etf"
     }
   ],
@@ -1520,6 +1520,30 @@
       "qty": 0.0069,
       "price": 694.461,
       "notional": 4.7918,
+      "rationale": "Cadence 10/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t125",
+      "time": "2026-12-15T18:10:29.425Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0069,
+      "price": 694.685,
+      "notional": 4.7933,
+      "rationale": "Cadence 10/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t126",
+      "time": "2026-12-15T18:10:29.425Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0069,
+      "price": 694.685,
+      "notional": 4.7933,
       "rationale": "Cadence 10/hr mandate tick — accumulate SPY",
       "venue": "yahoo-last",
       "mandateId": "cadence-10"
