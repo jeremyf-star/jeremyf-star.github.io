@@ -8,8 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "quotes": "node scripts/quotes.mjs",
-    "cadence": "node scripts/cadence-runner.mjs",
-    "cadence:dry": "node scripts/cadence-runner.mjs --dry-run"
+    "cadence": "node scripts/cadence-runner.mjs --minutes 15",
+    "cadence:dry": "node scripts/cadence-runner.mjs --minutes 15 --dry-run"
   },
   "dependencies": {
     "next": "^16.5.1",

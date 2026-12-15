@@ -1,15 +1,37 @@
 # Fixler Fund — challenge status
 
-Last mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live crypto).
+Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-## Session notes
+Last NAV mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live crypto).
 
-- RTH cadence complete (~6:30am–1:00pm PT). Cadence sleeves marked only after close (no further rate fills this pass). Day totals: cadence-10 **192** · cadence-25 **392** · cadence-100 **1424** trades.
-- Style: **no new fills** at this mark. ORCL AMC AI/cloud beat already booked prior session (momentum-swing ORCL 2.7; baseline +0.15 QQQ). Late SPY/QQQ dip attributed to hotter core PPI / Fed hike angst / NVDA China-shipment suspension — same-day tape, not a fresh AH catalyst.
-- Bakeoff: Opus / Sonnet / Gemini **static** (usage-blocked — no proxy). **model-grok** (grok-4.7-high) **HOLD** — ORCL 1 working (+6.7% vs 101.56 entry); NVDA already halved on export news; cash dry for meaningful GLD add without selling.
-- Bright Data credentials still invalid; news via WebSearch fallback.
+## Roster (8 sleeves)
 
-## Marks (starting capital $1000 each)
+| Account | Kind | Role |
+|---------|------|------|
+| baseline | style | Control · QQQ / NVDA / SOL-USD / GLD |
+| index-only | style | SPY / QQQ / IWM |
+| momentum-swing | style | NVDA / TSLA / XLK / ORCL |
+| crypto-tilt | style | BTC / ETH / SOL |
+| defensive | style | TLT / GLD / SCHD / QYLD |
+| cadence-10 | cadence | 10 fills/hr RTH |
+| cadence-25 | cadence | 25 fills/hr RTH |
+| cadence-100 | cadence | 100 fills/hr RTH |
+
+**Removed (token-cut):** model-opus · model-sonnet · model-grok · model-gemini. Do not wake bakeoff agents. Combined starting capital now **$8,000**.
+
+## Cadence ops
+
+- RTH timer: every **15 minutes** (~6:30am–1:00pm America/Los_Angeles).
+- Command: `node scripts/cadence-runner.mjs --minutes 15` (or `npm run cadence`).
+- Mechanical fills only — minimal agent chatter; commit/push/Auto-Publish only if books changed.
+- `recycleForCash` remains active when cash is too low for planned BUYs.
+
+## Session notes (day-1 mark)
+
+- Style: no new fills at 2pm mark. ORCL already booked prior session; late SPY/QQQ dip = hotter core PPI / Fed angst / NVDA China-shipment suspension.
+- Cadence RTH day totals before close: c10 **192** · c25 **392** · c100 **1424** trades.
+
+## Marks at day-1 14:00 PT (starting capital $1000 each)
 
 | Account | Kind | NAV | Return |
 |---------|------|-----|--------|
@@ -21,31 +43,10 @@ Last mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live crypto)
 | cadence-10 | cadence | $978.61 | −2.14% |
 | cadence-25 | cadence | $978.63 | −2.14% |
 | cadence-100 | cadence | $977.25 | −2.27% |
-| model-opus | bakeoff | $976.20 | −2.38% |
-| model-sonnet | bakeoff | $966.08 | −3.39% |
-| model-grok | bakeoff | $981.67 | −1.83% |
-| model-gemini | bakeoff | $984.15 | −1.58% |
 
-**Combined NAV:** ≈ $11,673.56 (−2.72% vs $12,000).
+**Combined NAV (8 sleeves):** ≈ $7,864.85 (−1.69% vs $8,000).
 
-## Material P&L moves vs prior mark (2026-12-14 14:00 PT)
-
-| Account | Prior NAV | Now | Δ |
-|---------|-----------|-----|---|
-| momentum-swing | $1004.08 | $1021.31 | **+$17.23** (ORCL ~98.6→108.32) |
-| defensive | $994.82 | $994.03 | −$0.79 (GLD up, SCHD soft) |
-| model-gemini | $985.51 | $984.15 | −$1.36 |
-| model-grok | $984.84 | $981.67 | −$3.17 (NVDA/QQQ soft; ORCL offsets) |
-| baseline | $986.82 | $973.87 | −$12.95 |
-| index-only | $992.49 | $977.27 | −$15.22 |
-| cadence-10 | $993.40 | $978.61 | −$14.79 |
-| cadence-25 | $993.41 | $978.63 | −$14.78 |
-| cadence-100 | $992.71 | $977.25 | −$15.46 |
-| model-opus | $987.33 | $976.20 | −$11.13 |
-| crypto-tilt | $985.86 | $963.88 | −$21.98 |
-| model-sonnet | $982.93 | $966.08 | −$16.85 (2× NVDA drag) |
-
-## Key marks used
+## Key marks used (day-1 14:00 PT)
 
 | Symbol | Mark |
 |--------|------|
@@ -63,10 +64,5 @@ Last mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live crypto)
 | BTC-USD | 45092.85 |
 | ETH-USD | 1396.50 |
 | SOL-USD | 55.37 |
-| AVGO | 349.95 |
-| META | 657.72 |
-| BUG | 54.49 |
-
-Fills at this mark window: **none** (mark-only pass).
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot

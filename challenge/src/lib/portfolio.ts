@@ -163,7 +163,6 @@ export async function getFundView(): Promise<FundView> {
       tradeCount: account.trades.length,
       statusNote: account.mandate.statusNote,
       tradesPerHour: account.mandate.tradesPerHour,
-      pinnedModel: account.mandate.pinnedModel,
     };
   });
 

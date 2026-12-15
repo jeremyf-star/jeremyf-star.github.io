@@ -7,11 +7,11 @@
  * exists — edit those account JSON files directly; do not use this script.
  *
  * Usage:
- *   node scripts/cadence-runner.mjs              # ~1 minute of fills (default)
- *   node scripts/cadence-runner.mjs --minutes 5  # one 5-minute timer slot
+ *   node scripts/cadence-runner.mjs               # ~1 minute of fills (default)
+ *   node scripts/cadence-runner.mjs --minutes 15  # one 15-minute RTH timer slot (standard)
  *   node scripts/cadence-runner.mjs --account cadence-10
  *   node scripts/cadence-runner.mjs --dry-run
- *   node scripts/cadence-runner.mjs --force      # ignore RTH gate (ops/testing only)
+ *   node scripts/cadence-runner.mjs --force       # ignore RTH gate (ops/testing only)
  *
  * Fill count ≈ round(tradesPerHour * minutes / 60) as micro round-trips on
  * liquid names (SPY, QQQ, NVDA). Outside America/Los_Angeles RTH

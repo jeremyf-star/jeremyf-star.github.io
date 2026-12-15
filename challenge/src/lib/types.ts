@@ -1,6 +1,6 @@
 export type AssetClass = "equity" | "etf" | "crypto" | "option" | "other";
 
-export type MandateKind = "style" | "cadence" | "model-bakeoff";
+export type MandateKind = "style" | "cadence";
 
 export type Mandate = {
   id: string;
@@ -11,8 +11,6 @@ export type Mandate = {
   tradesPerHour?: number;
   universe: string[];
   statusNote?: string;
-  /** Exact model slug that may trade this book (model-bakeoff only). */
-  pinnedModel?: string;
 };
 
 export type Position = {
@@ -81,7 +79,6 @@ export type FundIndex = {
     id: string;
     label: string;
     kind: MandateKind;
-    pinnedModel?: string;
   }>;
 };
 
@@ -129,7 +126,6 @@ export type AccountSummary = {
   tradeCount: number;
   statusNote?: string;
   tradesPerHour?: number;
-  pinnedModel?: string;
 };
 
 export type FundView = {
