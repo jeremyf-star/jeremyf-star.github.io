@@ -6858,6 +6858,15 @@
       "nav": 978.6277,
       "returnPct": -2.1372,
       "note": "Day-1 14:00 PT mark. Cadence RTH complete (~6:30–13:00 PT); marks only — no cadence fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 5.3643,
+      "positionsMark": 984.0164,
+      "nav": 989.3807,
+      "returnPct": -1.0619,
+      "note": "Day-2 14:00 PT mark. Cadence RTH complete (15-min ticks ~6:30–12:45 PT). Marks only — no cadence fills this pass."
     }
   ]
 }

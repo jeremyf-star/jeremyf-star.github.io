@@ -112,6 +112,15 @@
       "nav": 963.8784,
       "returnPct": -3.6122,
       "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 67.5399,
+      "positionsMark": 871.4988,
+      "nav": 939.0387,
+      "returnPct": -6.0961,
+      "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
     }
   ]
 }

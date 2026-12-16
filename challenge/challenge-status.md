@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live crypto).
+Last NAV mark: **2026-12-16 ≈2:00pm PT** (equity regular close + live crypto). Tip after this mark is the publish of that commit. Prior cadence tip `9ad0be0` (12:45 PT final RTH slice).
 
 ## Roster (8 sleeves)
 
@@ -26,43 +26,45 @@ Last NAV mark: **2026-12-15 ≈2:00pm PT** (RTH close / Yahoo fullday + live cry
 - Mechanical fills only — minimal agent chatter; commit/push/Auto-Publish only if books changed.
 - `recycleForCash` remains active when cash is too low for planned BUYs.
 
-## Session notes (day-1 mark)
+## Session notes (day-2 mark, 2026-12-16 14:00 PT)
 
-- Style: no new fills at 2pm mark. ORCL already booked prior session; late SPY/QQQ dip = hotter core PPI / Fed angst / NVDA China-shipment suspension.
-- Cadence RTH day totals before close: c10 **192** · c25 **392** · c100 **1424** trades.
+- **NO TRADE.** News since the 10am sweep is the same tape: tech relief rally into the cash close, dollar still firm, January hike still priced. BTC bounced off the morning low (~$42.7k at 10am) to about $43,947; still below the day-1 mark. No new headline that changes a style sleeve.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **183** · c25 **173** · c100 **842**. Marks only at 2pm.
 
-## Marks at day-1 14:00 PT (starting capital $1000 each)
+## Marks at day-2 14:00 PT (starting capital $1000 each)
 
-| Account | Kind | NAV | Return |
-|---------|------|-----|--------|
-| baseline | style | $973.87 | −2.61% |
-| index-only | style | $977.27 | −2.27% |
-| momentum-swing | style | $1021.31 | +2.13% |
-| crypto-tilt | style | $963.88 | −3.61% |
-| defensive | style | $994.03 | −0.60% |
-| cadence-10 | cadence | $978.61 | −2.14% |
-| cadence-25 | cadence | $978.63 | −2.14% |
-| cadence-100 | cadence | $977.25 | −2.27% |
+| Account | Kind | NAV | Since start | Day vs day-1 |
+|---------|------|-----|-------------|--------------|
+| baseline | style | $979.19 | −2.08% | +0.55% |
+| index-only | style | $989.96 | −1.00% | +1.30% |
+| momentum-swing | style | $1040.63 | +4.06% | +1.89% |
+| crypto-tilt | style | $939.04 | −6.10% | −2.58% |
+| defensive | style | $989.20 | −1.08% | −0.49% |
+| cadence-10 | cadence | $989.70 | −1.03% | +1.13% |
+| cadence-25 | cadence | $989.38 | −1.06% | +1.10% |
+| cadence-100 | cadence | $988.08 | −1.19% | +1.11% |
 
-**Combined NAV (8 sleeves):** ≈ $7,864.85 (−1.69% vs $8,000).
+**Combined NAV (8 sleeves):** $7,905.19 (−1.19% vs $8,000). Prior combined mark (day-1) was $7,864.85.
 
-## Key marks used (day-1 14:00 PT)
+## Key marks used (day-2 14:00 PT)
+
+Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:01 PM PT.
 
 | Symbol | Mark |
 |--------|------|
-| SPY | 688.57 |
-| QQQ | 626.53 |
-| IWM | 256.57 |
-| NVDA | 119.22 |
-| TSLA | 366.18 |
-| XLK | 152.00 |
-| ORCL | 108.32 |
-| GLD | 339.13 |
-| TLT | 82.33 |
-| SCHD | 33.04 |
-| QYLD | 16.57 |
-| BTC-USD | 45092.85 |
-| ETH-USD | 1396.50 |
-| SOL-USD | 55.37 |
+| SPY | 696.15 |
+| QQQ | 638.94 |
+| IWM | 258.54 |
+| NVDA | 123.28 |
+| TSLA | 363.56 |
+| XLK | 156.54 |
+| ORCL | 112.42 |
+| GLD | 335.09 |
+| TLT | 81.64 |
+| SCHD | 33.17 |
+| QYLD | 16.74 |
+| BTC-USD | 43947.48 |
+| ETH-USD | 1350.12 |
+| SOL-USD | 54.00 |
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot
