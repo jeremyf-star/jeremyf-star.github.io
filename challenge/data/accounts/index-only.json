@@ -121,6 +121,15 @@
       "nav": 989.961,
       "returnPct": -1.0039,
       "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "day-3 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 996.045,
+      "nav": 1024.107,
+      "returnPct": 2.4107,
+      "note": "Day-3 14:00 PT mark. Cash close is the same chip bounce already logged at 10am (Nasdaq +4.1%, NVDA 137.77). Micron beat after the close (rev $63.61B, adj EPS $39.93, Q2 guide about $68B) and the stock fell about 4-5% AH — priced in, MU outside every sleeve. BTC ~45910 is the same bounce zone as 10am. No style fills."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-16 ≈2:00pm PT** (equity regular close + live crypto). Tip after this mark is the publish of that commit. Prior cadence tip `9ad0be0` (12:45 PT final RTH slice).
+Last NAV mark: **2026-12-17 ≈2:00pm PT** (equity regular close + live crypto). Prior cadence tip `6b56306` (12:45 PT final RTH slice). Day fills: c10 **186** · c25 **156** · c100 **821**.
 
 ## Roster (8 sleeves)
 
@@ -33,40 +33,45 @@ Last NAV mark: **2026-12-16 ≈2:00pm PT** (equity regular close + live crypto).
 - Thu Dec 17, 10:00 AM PT: **NO TRADE.** Books unchanged. Cash session is the same chip bounce (Nasdaq about +3%, NVDA about +8–10%). Lutnick’s hearing produced no license revocation; Bessent still bars chips past the H200. Anthropic’s reported $17B Nvidia talks are not a deal. Micron’s $25B New York packaging line starts in 2031; the print is still after the close. Claims, Philly Fed, and the priced January hike are unchanged. 10-year near 4.98% and oil up about 3% on Hormuz do not change that. BTC spiked toward $46.2k and is back near $45.5–45.9k. Not material enough to flag.
 - Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **183** · c25 **173** · c100 **842**. Marks only at 2pm.
 
-## Marks at day-2 14:00 PT (starting capital $1000 each)
+## Session notes (day-3 mark, 2026-12-17 14:00 PT)
 
-| Account | Kind | NAV | Since start | Day vs day-1 |
+- **NO TRADE.** Cash close is the same chip bounce already logged at 10am (Nasdaq about +4.1%, NVDA 137.77, +11.8%). Micron’s after-close beat (revenue $63.61B, adjusted EPS $39.93, Q2 guide about $68B) sold off about 4–5% after hours — priced in, and MU is outside every sleeve. BTC about $45,910 is the same bounce zone as 10am. Cadence marks only.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **821**.
+
+## Marks at day-3 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-2 |
 |---------|------|-----|-------------|--------------|
-| baseline | style | $979.19 | −2.08% | +0.55% |
-| index-only | style | $989.96 | −1.00% | +1.30% |
-| momentum-swing | style | $1040.63 | +4.06% | +1.89% |
-| crypto-tilt | style | $939.04 | −6.10% | −2.58% |
-| defensive | style | $989.20 | −1.08% | −0.49% |
-| cadence-10 | cadence | $989.70 | −1.03% | +1.13% |
-| cadence-25 | cadence | $989.38 | −1.06% | +1.10% |
-| cadence-100 | cadence | $988.08 | −1.19% | +1.11% |
+| baseline | style | $1,027.66 | +2.77% | +4.95% |
+| index-only | style | $1,024.11 | +2.41% | +3.45% |
+| momentum-swing | style | $1,101.50 | +10.15% | +5.85% |
+| crypto-tilt | style | $997.88 | −0.21% | +6.27% |
+| defensive | style | $993.09 | −0.69% | +0.39% |
+| cadence-10 | cadence | $1,025.02 | +2.50% | +3.57% |
+| cadence-25 | cadence | $1,022.43 | +2.24% | +3.34% |
+| cadence-100 | cadence | $1,021.22 | +2.12% | +3.35% |
 
-**Combined NAV (8 sleeves):** $7,905.19 (−1.19% vs $8,000). Prior combined mark (day-1) was $7,864.85.
+**Combined NAV (8 sleeves):** $8,212.91 (+2.66% vs $8,000). Prior combined mark (day-2) was $7,905.19. Day change about +3.89%.
 
-## Key marks used (day-2 14:00 PT)
+## Key marks used (day-3 14:00 PT)
 
-Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:01 PM PT.
+Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:00 PM PT.
 
 | Symbol | Mark |
 |--------|------|
-| SPY | 696.15 |
-| QQQ | 638.94 |
-| IWM | 258.54 |
-| NVDA | 123.28 |
-| TSLA | 363.56 |
-| XLK | 156.54 |
-| ORCL | 112.42 |
-| GLD | 335.09 |
-| TLT | 81.64 |
-| SCHD | 33.17 |
-| QYLD | 16.74 |
-| BTC-USD | 43947.48 |
-| ETH-USD | 1350.12 |
-| SOL-USD | 54.00 |
+| SPY | 719.14 |
+| QQQ | 667.39 |
+| IWM | 264.92 |
+| NVDA | 137.77 |
+| TSLA | 376.03 |
+| XLK | 165.48 |
+| ORCL | 120.01 |
+| GLD | 339.19 |
+| TLT | 80.58 |
+| SCHD | 33.69 |
+| QYLD | 16.87 |
+| BTC-USD | 45909.64 |
+| ETH-USD | 1488.64 |
+| SOL-USD | 57.84 |
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot
