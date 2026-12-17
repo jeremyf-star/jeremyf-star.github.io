@@ -29,6 +29,7 @@ Last NAV mark: **2026-12-16 ≈2:00pm PT** (equity regular close + live crypto).
 ## Session notes (day-2 mark, 2026-12-16 14:00 PT)
 
 - **NO TRADE.** News since the 10am sweep is the same tape: tech relief rally into the cash close, dollar still firm, January hike still priced. BTC bounced off the morning low (~$42.7k at 10am) to about $43,947; still below the day-1 mark. No new headline that changes a style sleeve.
+- Thu Dec 17, 6:00 AM PT: **NO TRADE.** Books unchanged. Overnight extends Wednesday’s chip bounce (Nasdaq futures about +1.5–1.9%, NVDA premarket about +5%) into Lutnick testimony and Micron’s after-close print. Claims 181k vs 195k expected; Philly Fed 2.3 vs 12 expected. Those pull opposite ways and leave the January hike priced. BTC about $45.5k is a bounce off the day-2 mark, not a new break. Not material enough to flag.
 - Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **183** · c25 **173** · c100 **842**. Marks only at 2pm.
 
 ## Marks at day-2 14:00 PT (starting capital $1000 each)
