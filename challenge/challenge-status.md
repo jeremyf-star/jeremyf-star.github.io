@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-17 ≈2:00pm PT** (equity regular close + live crypto). Prior cadence tip `6b56306` (12:45 PT final RTH slice). Day fills: c10 **186** · c25 **156** · c100 **821**.
+Last NAV mark: **2026-12-18 ≈2:00pm PT** (equity regular close + live crypto). Prior cadence tip `c1486f8` (12:45 PT final RTH slice). Day fills: c10 **186** · c25 **156** · c100 **819**.
 
 ## Roster (8 sleeves)
 
@@ -40,40 +40,45 @@ Last NAV mark: **2026-12-17 ≈2:00pm PT** (equity regular close + live crypto).
 - Fri Dec 18, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. Overnight is a giveback of Thursday’s bounce, not a new break. Nasdaq futures about −0.5% and NVDA premarket about −1.5% after Thursday’s +4% / +12% close. Micron is still about −6% premarket on the same sell-the-news already logged at 2pm; MU is outside every sleeve. Bank of Japan’s hike to 1.5% was expected. BTC live about $44,088, back near the day-2 mark after Thursday’s ~$45,910 print. Not material enough to flag.
 - Fri Dec 18, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Cash session reversed the premarket giveback: SPY 725.87, QQQ 674.77, NVDA 138.86 vs Thursday marks 719.14 / 667.39 / 137.77. Micron still about −6–8% on the same sell-the-news; MU is outside every sleeve. NY Fed Williams said rates likely need to go higher; January hike was already priced and the 10-year is still near 4.98–4.99%. TSLA 390.37 (+3.8%) on a Seaport target lift to $483 from $475 and a California driverless-permit application still under review — momentum-swing already holds 1 share, cash about $15, not a new break. GLD 335.15 vs 339.19 is a modest gold dip, not a defensive rewrite. BTC 45,622 is back near the day-3 mark after the 6am ~$44,088 print. Cadence 10:00 tick already done (tip `926c584`). Not material enough to flag.
 
-## Marks at day-3 14:00 PT (starting capital $1000 each)
+## Session notes (day-4 mark, 2026-12-18 14:00 PT)
 
-| Account | Kind | NAV | Since start | Day vs day-2 |
+- **NO TRADE.** Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92% to 24,888, S&P +1.46%, NVDA 141.22 / +2.5%, TSLA 393.33 / +4.6%). Micron still about −6% on the same sell-the-news; MU is outside every sleeve. Cybersecurity names jumped, but CRWD/PANW/ZS are outside every sleeve. Anthropic’s Nasdaq-100 add is after the bell and outside the books. Williams/Hammack hike talk leaves the already-priced January hike in place; 10-year still near 4.98%. GLD 333.99 (−1.53%) is the same gold dip noted at 10am, not a defensive rewrite. BTC about $45,998 is back near the day-3 mark after the morning dip. Cadence marks only.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **819**.
+
+## Marks at day-4 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-3 |
 |---------|------|-----|-------------|--------------|
-| baseline | style | $1,027.66 | +2.77% | +4.95% |
-| index-only | style | $1,024.11 | +2.41% | +3.45% |
-| momentum-swing | style | $1,101.50 | +10.15% | +5.85% |
-| crypto-tilt | style | $997.88 | −0.21% | +6.27% |
-| defensive | style | $993.09 | −0.69% | +0.39% |
-| cadence-10 | cadence | $1,025.02 | +2.50% | +3.57% |
-| cadence-25 | cadence | $1,022.43 | +2.24% | +3.34% |
-| cadence-100 | cadence | $1,021.22 | +2.12% | +3.35% |
+| baseline | style | $1,036.60 | +3.66% | +0.87% |
+| index-only | style | $1,036.27 | +3.63% | +1.19% |
+| momentum-swing | style | $1,127.65 | +12.76% | +2.37% |
+| crypto-tilt | style | $1,008.31 | +0.83% | +1.04% |
+| defensive | style | $991.68 | −0.83% | −0.14% |
+| cadence-10 | cadence | $1,037.97 | +3.80% | +1.26% |
+| cadence-25 | cadence | $1,034.22 | +3.42% | +1.15% |
+| cadence-100 | cadence | $1,033.04 | +3.30% | +1.16% |
 
-**Combined NAV (8 sleeves):** $8,212.91 (+2.66% vs $8,000). Prior combined mark (day-2) was $7,905.19. Day change about +3.89%.
+**Combined NAV (8 sleeves):** $8,305.74 (+3.82% vs $8,000). Prior combined mark (day-3) was $8,212.91. Day change about +1.13%.
 
-## Key marks used (day-3 14:00 PT)
+## Key marks used (day-4 14:00 PT)
 
 Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:00 PM PT.
 
 | Symbol | Mark |
 |--------|------|
-| SPY | 719.14 |
-| QQQ | 667.39 |
-| IWM | 264.92 |
-| NVDA | 137.77 |
-| TSLA | 376.03 |
-| XLK | 165.48 |
-| ORCL | 120.01 |
-| GLD | 339.19 |
-| TLT | 80.58 |
-| SCHD | 33.69 |
-| QYLD | 16.87 |
-| BTC-USD | 45909.64 |
-| ETH-USD | 1488.64 |
-| SOL-USD | 57.84 |
+| SPY | 727.39 |
+| QQQ | 677.90 |
+| IWM | 266.81 |
+| NVDA | 141.22 |
+| TSLA | 393.33 |
+| XLK | 168.27 |
+| ORCL | 120.46 |
+| GLD | 333.99 |
+| TLT | 80.34 |
+| SCHD | 34.19 |
+| QYLD | 17.12 |
+| BTC-USD | 45998.09 |
+| ETH-USD | 1530.94 |
+| SOL-USD | 58.20 |
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot
