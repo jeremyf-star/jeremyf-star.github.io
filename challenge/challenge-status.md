@@ -37,6 +37,7 @@ Last NAV mark: **2026-12-17 ≈2:00pm PT** (equity regular close + live crypto).
 
 - **NO TRADE.** Cash close is the same chip bounce already logged at 10am (Nasdaq about +4.1%, NVDA 137.77, +11.8%). Micron’s after-close beat (revenue $63.61B, adjusted EPS $39.93, Q2 guide about $68B) sold off about 4–5% after hours — priced in, and MU is outside every sleeve. BTC about $45,910 is the same bounce zone as 10am. Cadence marks only.
 - Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **821**.
+- Fri Dec 18, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. Overnight is a giveback of Thursday’s bounce, not a new break. Nasdaq futures about −0.5% and NVDA premarket about −1.5% after Thursday’s +4% / +12% close. Micron is still about −6% premarket on the same sell-the-news already logged at 2pm; MU is outside every sleeve. Bank of Japan’s hike to 1.5% was expected. BTC live about $44,088, back near the day-2 mark after Thursday’s ~$45,910 print. Not material enough to flag.
 
 ## Marks at day-3 14:00 PT (starting capital $1000 each)
 
