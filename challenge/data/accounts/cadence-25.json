@@ -30,22 +30,22 @@
     {
       "symbol": "SPY",
       "qty": 1.3917,
-      "avgCost": 704.852,
-      "costBasis": 980.9425,
+      "avgCost": 704.9622,
+      "costBasis": 981.096,
       "assetClass": "etf"
     },
     {
       "symbol": "QQQ",
       "qty": 0.0157,
-      "avgCost": 676.1592,
-      "costBasis": 10.6157,
+      "avgCost": 676.5223,
+      "costBasis": 10.6214,
       "assetClass": "etf"
     },
     {
       "symbol": "NVDA",
       "qty": 0.0418,
-      "avgCost": 139.1828,
-      "costBasis": 5.8178,
+      "avgCost": 139.5148,
+      "costBasis": 5.8317,
       "assetClass": "etf"
     }
   ],
@@ -10282,6 +10282,78 @@
       "qty": 0.0359,
       "price": 139.34,
       "notional": 5.0023,
+      "rationale": "Cadence 25/hr mandate tick — recycle NVDA",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t854",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0069,
+      "price": 727.21,
+      "notional": 5.0177,
+      "rationale": "Cadence 25/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t855",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0074,
+      "price": 676.93,
+      "notional": 5.0093,
+      "rationale": "Cadence 25/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t856",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 0.0357,
+      "price": 139.905,
+      "notional": 4.9946,
+      "rationale": "Cadence 25/hr mandate tick — accumulate NVDA",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t857",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0069,
+      "price": 727.21,
+      "notional": 5.0177,
+      "rationale": "Cadence 25/hr mandate tick — recycle SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t858",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.0074,
+      "price": 676.93,
+      "notional": 5.0093,
+      "rationale": "Cadence 25/hr mandate tick — accumulate QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-25"
+    },
+    {
+      "id": "t859",
+      "time": "2026-12-18T20:00:42.523Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 0.0357,
+      "price": 139.905,
+      "notional": 4.9946,
       "rationale": "Cadence 25/hr mandate tick — recycle NVDA",
       "venue": "yahoo-last",
       "mandateId": "cadence-25"
