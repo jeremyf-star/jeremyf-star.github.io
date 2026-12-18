@@ -25,27 +25,20 @@
     ],
     "statusNote": "RTH cadence active — target 10 trades/hour on SPY, QQQ, NVDA."
   },
-  "cash": 0.2554,
+  "cash": 0.2488,
   "positions": [
     {
       "symbol": "SPY",
-      "qty": 1.3365,
-      "avgCost": 703.3188,
-      "costBasis": 939.9855,
+      "qty": 1.3366,
+      "avgCost": 703.4303,
+      "costBasis": 940.205,
       "assetClass": "etf"
     },
     {
       "symbol": "NVDA",
-      "qty": 0.4617,
-      "avgCost": 136.4817,
-      "costBasis": 63.0136,
-      "assetClass": "etf"
-    },
-    {
-      "symbol": "QQQ",
-      "qty": 0.0002,
-      "avgCost": 670.5,
-      "costBasis": 0.134,
+      "qty": 0.4622,
+      "avgCost": 136.5539,
+      "costBasis": 63.1152,
       "assetClass": "etf"
     }
   ],
@@ -7498,6 +7491,78 @@
       "qty": 0.0349,
       "price": 137.45,
       "notional": 4.797,
+      "rationale": "Cadence 10/hr mandate tick — accumulate NVDA",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t622",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 673.93,
+      "notional": 0.0674,
+      "rationale": "Cadence 10/hr — recycle QQQ to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t623",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 0.0341,
+      "price": 137.444,
+      "notional": 4.6868,
+      "rationale": "Cadence 10/hr — recycle NVDA to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t624",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.0066,
+      "price": 726.03,
+      "notional": 4.7918,
+      "rationale": "Cadence 10/hr mandate tick — accumulate SPY",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t625",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 0.0001,
+      "price": 673.93,
+      "notional": 0.0674,
+      "rationale": "Cadence 10/hr mandate tick — recycle QQQ",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t626",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 0.0065,
+      "price": 726.03,
+      "notional": 4.7192,
+      "rationale": "Cadence 10/hr — recycle SPY to fund fills",
+      "venue": "yahoo-last",
+      "mandateId": "cadence-10"
+    },
+    {
+      "id": "t627",
+      "time": "2026-12-18T16:30:13.691Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 0.0346,
+      "price": 137.444,
+      "notional": 4.7556,
       "rationale": "Cadence 10/hr mandate tick — accumulate NVDA",
       "venue": "yahoo-last",
       "mandateId": "cadence-10"
