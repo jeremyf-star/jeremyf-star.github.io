@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "name": "Momentum Swing",
+    "brand": "FIXLER",
+    "accountId": "momentum-swing",
+    "startingCapital": 1000,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Equity-focused momentum / swing sleeve."
+  },
+  "mandate": {
+    "id": "momentum-swing",
+    "label": "Momentum Swing",
+    "kind": "style",
+    "summary": "Liquid single names + sector ETFs; trade on strength/weakness. Higher turnover.",
+    "rthOnly": false,
+    "universe": [
+      "NVDA",
+      "TSLA",
+      "AMD",
+      "XLK",
+      "XLF",
+      "ORCL"
+    ],
+    "statusNote": "ORCL AMC beat — added ORCL; exited AMD."
+  },
+  "cash": 15.45,
+  "positions": [
+    {
+      "symbol": "NVDA",
+      "qty": 1,
+      "avgCost": 127.53,
+      "costBasis": 127.53,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "TSLA",
+      "qty": 1,
+      "avgCost": 349.17,
+      "costBasis": 349.17,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "XLK",
+      "qty": 1.5,
+      "avgCost": 156.07,
+      "costBasis": 234.105,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "ORCL",
+      "qty": 2.7,
+      "avgCost": 100.18,
+      "costBasis": 270.486,
+      "assetClass": "equity"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 2,
+      "price": 127.53,
+      "notional": 255.06,
+      "rationale": "Momentum leader — AI semiconductor strength",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "qty": 1,
+      "price": 349.17,
+      "notional": 349.17,
+      "rationale": "High-beta single-name swing sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "XLK",
+      "side": "BUY",
+      "qty": 1.5,
+      "price": 156.07,
+      "notional": 234.105,
+      "rationale": "Tech sector ETF confirmation of equity momentum",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "AMD",
+      "side": "BUY",
+      "qty": 0.3,
+      "price": 420.28,
+      "notional": 126.084,
+      "rationale": "Secondary chip momentum name",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T15:02:04Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 127.805,
+      "notional": 127.805,
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative — trim NVDA (momentum sleeve; keep TSLA on FSD China strength)",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t006",
+      "time": "2026-12-14T21:01:36.766Z",
+      "symbol": "ORCL",
+      "side": "BUY",
+      "qty": 1.5,
+      "price": 98.9,
+      "notional": 148.35,
+      "rationale": "ORCL reports AMC: cloud/infra growth + data-center financing + cash-flow read on $90B FY27 AI target; shares bid into close — initiate liquid single-name ORCL in momentum sleeve (AH/public quote OK).",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t007",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "AMD",
+      "side": "SELL",
+      "qty": 0.3,
+      "price": 408.5,
+      "notional": 122.55,
+      "rationale": "ORCL AMC beat confirmation: rotate lagging AMD into ORCL — AI infra demand print (cloud +80%, IaaS +146%, raised guides) outweighs FCF/RPO noise in AH bid.",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t008",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "ORCL",
+      "side": "BUY",
+      "qty": 1.2,
+      "price": 101.78,
+      "notional": 122.136,
+      "rationale": "ORCL AMC: Adj EPS $2.04 vs $1.89, rev $22.09B (+38% y/y), cloud +80%/IaaS +146%, Q3 guide above Street; AH ~$101.8 — add to existing ORCL long on print.",
+      "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 35.581,
+      "positionsMark": 964.419,
+      "nav": 1000,
+      "returnPct": 0,
+      "note": "Opening momentum book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 988.6259,
+      "nav": 1004.0759,
+      "returnPct": 0.4076,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 1005.864,
+      "nav": 1021.314,
+      "returnPct": 2.1314,
+      "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 1025.184,
+      "nav": 1040.634,
+      "returnPct": 4.0634,
+      "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "day-3 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 1086.047,
+      "nav": 1101.497,
+      "returnPct": 10.1497,
+      "note": "Day-3 14:00 PT mark. Cash close is the same chip bounce already logged at 10am (Nasdaq +4.1%, NVDA 137.77). Micron beat after the close (rev $63.61B, adj EPS $39.93, Q2 guide about $68B) and the stock fell about 4-5% AH — priced in, MU outside every sleeve. BTC ~45910 is the same bounce zone as 10am. No style fills."
+    },
+    {
+      "date": "2026-12-18",
+      "label": "day-4 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 1112.197,
+      "nav": 1127.647,
+      "returnPct": 12.7647,
+      "note": "Day-4 14:00 PT mark. Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92%, NVDA 141.22, TSLA 393.33). Micron still about -6% on the same sell-the-news; MU outside every sleeve. BTC ~45998 is back near the day-3 mark. No style fills."
+    },
+    {
+      "date": "2026-12-19",
+      "label": "day-5 14:00 PT mark",
+      "cash": 15.45,
+      "positionsMark": 1112.197,
+      "nav": 1127.647,
+      "returnPct": 12.7647,
+      "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
+    }
+  ]
+}

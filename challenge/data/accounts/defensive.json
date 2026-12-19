@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "name": "Defensive",
+    "brand": "FIXLER",
+    "accountId": "defensive",
+    "startingCapital": 1000,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Defensive ETF sleeve (TLT/GLD/SCHD/QYLD)."
+  },
+  "mandate": {
+    "id": "defensive",
+    "label": "Defensive",
+    "kind": "style",
+    "summary": "Bonds / gold / dividend / covered-call ETFs. Aim to lose less risk-off.",
+    "rthOnly": false,
+    "universe": [
+      "TLT",
+      "GLD",
+      "SCHD",
+      "QYLD"
+    ]
+  },
+  "cash": 11.35,
+  "positions": [
+    {
+      "symbol": "TLT",
+      "qty": 4,
+      "avgCost": 81.78,
+      "costBasis": 327.12,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "GLD",
+      "qty": 1,
+      "avgCost": 340.79,
+      "costBasis": 340.79,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "SCHD",
+      "qty": 6,
+      "avgCost": 34.02,
+      "costBasis": 204.12,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QYLD",
+      "qty": 7,
+      "avgCost": 16.66,
+      "costBasis": 116.62,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "TLT",
+      "side": "BUY",
+      "qty": 4,
+      "price": 81.78,
+      "notional": 327.12,
+      "rationale": "Long-duration Treasuries — risk-off ballast",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "GLD",
+      "side": "BUY",
+      "qty": 1,
+      "price": 340.79,
+      "notional": 340.79,
+      "rationale": "Gold hedge for equity drawdowns",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "SCHD",
+      "side": "BUY",
+      "qty": 6,
+      "price": 34.02,
+      "notional": 204.12,
+      "rationale": "Quality dividend equity sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "QYLD",
+      "side": "BUY",
+      "qty": 7,
+      "price": 16.66,
+      "notional": 116.62,
+      "rationale": "Covered-call Nasdaq income overlay",
+      "venue": "yahoo-last",
+      "mandateId": "defensive"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 11.35,
+      "positionsMark": 988.65,
+      "nav": 1000,
+      "returnPct": 0,
+      "note": "Opening defensive book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 983.468,
+      "nav": 994.818,
+      "returnPct": -0.5182,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 982.68,
+      "nav": 994.03,
+      "returnPct": -0.597,
+      "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 977.85,
+      "nav": 989.2,
+      "returnPct": -1.08,
+      "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "day-3 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 981.74,
+      "nav": 993.09,
+      "returnPct": -0.691,
+      "note": "Day-3 14:00 PT mark. Cash close is the same chip bounce already logged at 10am (Nasdaq +4.1%, NVDA 137.77). Micron beat after the close (rev $63.61B, adj EPS $39.93, Q2 guide about $68B) and the stock fell about 4-5% AH — priced in, MU outside every sleeve. BTC ~45910 is the same bounce zone as 10am. No style fills."
+    },
+    {
+      "date": "2026-12-18",
+      "label": "day-4 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 980.33,
+      "nav": 991.68,
+      "returnPct": -0.832,
+      "note": "Day-4 14:00 PT mark. Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92%, NVDA 141.22, TSLA 393.33). Micron still about -6% on the same sell-the-news; MU outside every sleeve. BTC ~45998 is back near the day-3 mark. No style fills."
+    },
+    {
+      "date": "2026-12-19",
+      "label": "day-5 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 980.33,
+      "nav": 991.68,
+      "returnPct": -0.832,
+      "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
+    }
+  ]
+}

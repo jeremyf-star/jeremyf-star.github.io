@@ -1,0 +1,49 @@
+{
+  "brand": "FIXLER",
+  "challengeStart": "2026-12-14",
+  "challengeEnd": "2027-01-14",
+  "timezone": "America/Los_Angeles",
+  "startingCapitalPerAccount": 1000.0,
+  "accounts": [
+    {
+      "id": "baseline",
+      "label": "Baseline",
+      "kind": "style"
+    },
+    {
+      "id": "index-only",
+      "label": "Index Only",
+      "kind": "style"
+    },
+    {
+      "id": "momentum-swing",
+      "label": "Momentum Swing",
+      "kind": "style"
+    },
+    {
+      "id": "crypto-tilt",
+      "label": "Crypto Tilt",
+      "kind": "style"
+    },
+    {
+      "id": "defensive",
+      "label": "Defensive",
+      "kind": "style"
+    },
+    {
+      "id": "cadence-10",
+      "label": "Cadence 10/hr",
+      "kind": "cadence"
+    },
+    {
+      "id": "cadence-25",
+      "label": "Cadence 25/hr",
+      "kind": "cadence"
+    },
+    {
+      "id": "cadence-100",
+      "label": "Cadence 100/hr",
+      "kind": "cadence"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+# Fixler Fund — challenge status
+
+Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
+
+Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**.
+
+## Roster (8 sleeves)
+
+| Account | Kind | Role |
+|---------|------|------|
+| baseline | style | Control · QQQ / NVDA / SOL-USD / GLD |
+| index-only | style | SPY / QQQ / IWM |
+| momentum-swing | style | NVDA / TSLA / XLK / ORCL |
+| crypto-tilt | style | BTC / ETH / SOL |
+| defensive | style | TLT / GLD / SCHD / QYLD |
+| cadence-10 | cadence | 10 fills/hr RTH |
+| cadence-25 | cadence | 25 fills/hr RTH |
+| cadence-100 | cadence | 100 fills/hr RTH |
+
+**Removed (token-cut):** model-opus · model-sonnet · model-grok · model-gemini. Do not wake bakeoff agents. Combined starting capital now **$8,000**.
+
+## Cadence ops
+
+- RTH timer: every **15 minutes** (~6:30am–1:00pm America/Los_Angeles).
+- Command: `node scripts/cadence-runner.mjs --minutes 15` (or `npm run cadence`).
+- Mechanical fills only — minimal agent chatter; commit/push/Auto-Publish only if books changed.
+- `recycleForCash` remains active when cash is too low for planned BUYs.
+
+## Session notes (day-2 mark, 2026-12-16 14:00 PT)
+
+- **NO TRADE.** News since the 10am sweep is the same tape: tech relief rally into the cash close, dollar still firm, January hike still priced. BTC bounced off the morning low (~$42.7k at 10am) to about $43,947; still below the day-1 mark. No new headline that changes a style sleeve.
+- Thu Dec 17, 6:00 AM PT: **NO TRADE.** Books unchanged. Overnight extends Wednesday’s chip bounce (Nasdaq futures about +1.5–1.9%, NVDA premarket about +5%) into Lutnick testimony and Micron’s after-close print. Claims 181k vs 195k expected; Philly Fed 2.3 vs 12 expected. Those pull opposite ways and leave the January hike priced. BTC about $45.5k is a bounce off the day-2 mark, not a new break. Not material enough to flag.
+- Thu Dec 17, 10:00 AM PT: **NO TRADE.** Books unchanged. Cash session is the same chip bounce (Nasdaq about +3%, NVDA about +8–10%). Lutnick’s hearing produced no license revocation; Bessent still bars chips past the H200. Anthropic’s reported $17B Nvidia talks are not a deal. Micron’s $25B New York packaging line starts in 2031; the print is still after the close. Claims, Philly Fed, and the priced January hike are unchanged. 10-year near 4.98% and oil up about 3% on Hormuz do not change that. BTC spiked toward $46.2k and is back near $45.5–45.9k. Not material enough to flag.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **183** · c25 **173** · c100 **842**. Marks only at 2pm.
+
+## Session notes (day-3 mark, 2026-12-17 14:00 PT)
+
+- **NO TRADE.** Cash close is the same chip bounce already logged at 10am (Nasdaq about +4.1%, NVDA 137.77, +11.8%). Micron’s after-close beat (revenue $63.61B, adjusted EPS $39.93, Q2 guide about $68B) sold off about 4–5% after hours — priced in, and MU is outside every sleeve. BTC about $45,910 is the same bounce zone as 10am. Cadence marks only.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **821**.
+- Fri Dec 18, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. Overnight is a giveback of Thursday’s bounce, not a new break. Nasdaq futures about −0.5% and NVDA premarket about −1.5% after Thursday’s +4% / +12% close. Micron is still about −6% premarket on the same sell-the-news already logged at 2pm; MU is outside every sleeve. Bank of Japan’s hike to 1.5% was expected. BTC live about $44,088, back near the day-2 mark after Thursday’s ~$45,910 print. Not material enough to flag.
+- Fri Dec 18, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Cash session reversed the premarket giveback: SPY 725.87, QQQ 674.77, NVDA 138.86 vs Thursday marks 719.14 / 667.39 / 137.77. Micron still about −6–8% on the same sell-the-news; MU is outside every sleeve. NY Fed Williams said rates likely need to go higher; January hike was already priced and the 10-year is still near 4.98–4.99%. TSLA 390.37 (+3.8%) on a Seaport target lift to $483 from $475 and a California driverless-permit application still under review — momentum-swing already holds 1 share, cash about $15, not a new break. GLD 335.15 vs 339.19 is a modest gold dip, not a defensive rewrite. BTC 45,622 is back near the day-3 mark after the 6am ~$44,088 print. Cadence 10:00 tick already done (tip `926c584`). Not material enough to flag.
+
+## Session notes (day-4 mark, 2026-12-18 14:00 PT)
+
+- **NO TRADE.** Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92% to 24,888, S&P +1.46%, NVDA 141.22 / +2.5%, TSLA 393.33 / +4.6%). Micron still about −6% on the same sell-the-news; MU is outside every sleeve. Cybersecurity names jumped, but CRWD/PANW/ZS are outside every sleeve. Anthropic’s Nasdaq-100 add is after the bell and outside the books. Williams/Hammack hike talk leaves the already-priced January hike in place; 10-year still near 4.98%. GLD 333.99 (−1.53%) is the same gold dip noted at 10am, not a defensive rewrite. BTC about $45,998 is back near the day-3 mark after the morning dip. Cadence marks only.
+- Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **819**.
+- Sat Dec 19, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. US cash is closed; equity quotes are still Friday’s marks (NVDA 141.22, TSLA 393.33, SPY 727.39). Weekend recaps restate Friday’s three-day rebound, Micron’s sell-the-news, and the already-priced January hike — no new break. Crypto bounced overnight: BTC 47,277, ETH 1,563, SOL 60.26 vs day-4 marks 45,998 / 1,531 / 58.20. Coverage ties the move to short covering after Friday’s dip toward $44k, with no new catalyst; crypto-tilt and baseline already hold BTC/ETH/SOL. Cadence stays RTH-only. Not material enough to flag.
+- Sat Dec 19, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Nothing new since 6am. US cash still closed; equities still Friday marks. Crypto held the same bounce: BTC 47,160, ETH 1,561, SOL 60.17 vs 6am 47,277 / 1,563 / 60.26. Still short-covering after Friday’s dip; no new catalyst. SEC tokenization relief for Equiniti/Bullish is outside the books. Cadence RTH-only. Not material enough to flag.
+
+## Session notes (day-5 mark, 2026-12-19 14:00 PT)
+
+- **NO TRADE.** Weekend recaps restate Friday’s rebound and Micron sell-the-news. Four-state AI lawsuit vs Alphabet/Alibaba is outside the books. Crypto held the Saturday bounce already judged not material at 6am/10am (BTC 47,159, ETH 1,560, SOL 60.37) — still short-covering, no new catalyst. Equity marks are Friday last quotes. Cadence marks only.
+
+## Marks at day-5 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-4 |
+|---------|------|-----|-------------|--------------|
+| baseline | style | $1,044.20 | +4.42% | +0.73% |
+| index-only | style | $1,036.27 | +3.63% | 0.00% |
+| momentum-swing | style | $1,127.65 | +12.76% | 0.00% |
+| crypto-tilt | style | $1,032.29 | +3.23% | +2.38% |
+| defensive | style | $991.68 | −0.83% | 0.00% |
+| cadence-10 | cadence | $1,037.97 | +3.80% | 0.00% |
+| cadence-25 | cadence | $1,034.22 | +3.42% | 0.00% |
+| cadence-100 | cadence | $1,033.04 | +3.30% | 0.00% |
+
+**Combined NAV (8 sleeves):** $8,337.31 (+4.22% vs $8,000). Prior combined mark (day-4) was $8,305.74. Day change about +0.38%.
+
+## Key marks used (day-5 14:00 PT)
+
+US cash closed. Equity prints are Friday’s last valid quotes. Crypto is the live print near 2:00 PM PT.
+
+| Symbol | Mark |
+|--------|------|
+| SPY | 727.39 |
+| QQQ | 677.90 |
+| IWM | 266.81 |
+| NVDA | 141.22 |
+| TSLA | 393.33 |
+| XLK | 168.27 |
+| ORCL | 120.46 |
+| GLD | 333.99 |
+| TLT | 80.34 |
+| SCHD | 34.19 |
+| QYLD | 17.12 |
+| BTC-USD | 47159.42 |
+| ETH-USD | 1560.22 |
+| SOL-USD | 60.37 |
+
+Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot

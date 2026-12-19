@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "name": "Baseline",
+    "brand": "FIXLER",
+    "accountId": "baseline",
+    "startingCapital": 1000,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "Migrated from the original single Fixler book. Control arm."
+  },
+  "mandate": {
+    "id": "baseline",
+    "label": "Baseline",
+    "kind": "style",
+    "summary": "Control arm — QQQ / NVDA / SOL-USD / GLD. Light rebalance.",
+    "rthOnly": false,
+    "universe": [
+      "QQQ",
+      "NVDA",
+      "SOL-USD",
+      "GLD"
+    ],
+    "statusNote": "ORCL AMC print — added QQQ AI/cloud proxy."
+  },
+  "cash": 84.05,
+  "positions": [
+    {
+      "symbol": "QQQ",
+      "qty": 0.65,
+      "avgCost": 638.5462,
+      "costBasis": 415.055,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "NVDA",
+      "qty": 1,
+      "avgCost": 127.53,
+      "costBasis": 127.53,
+      "assetClass": "equity"
+    },
+    {
+      "symbol": "SOL-USD",
+      "qty": 3.5,
+      "avgCost": 58.07,
+      "costBasis": 203.245,
+      "assetClass": "crypto"
+    },
+    {
+      "symbol": "GLD",
+      "qty": 0.5,
+      "avgCost": 340.79,
+      "costBasis": 170.395,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 640.57,
+      "notional": 320.285,
+      "rationale": "Core tech-beta sleeve for the month-long risk-on window",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "qty": 2,
+      "price": 127.53,
+      "notional": 255.06,
+      "rationale": "Concentrated AI semiconductor exposure; liquid single-name swing",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "SOL-USD",
+      "side": "BUY",
+      "qty": 3.5,
+      "price": 58.07,
+      "notional": 203.245,
+      "rationale": "24/7 crypto beta; Solana liquidity for short-horizon moves",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t004",
+      "time": "2026-12-14T07:15:00Z",
+      "symbol": "GLD",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 340.79,
+      "notional": 170.395,
+      "rationale": "Gold ETF hedge against equity/crypto drawdowns",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t005",
+      "time": "2026-12-14T15:02:04Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 127.805,
+      "notional": 127.805,
+      "rationale": "WaPo/senators bipartisan push for immediate NVDA AI chip export crackdown (China + SE Asia license revoke risk); Newsquawk NQ flipping negative — trim NVDA (baseline control sleeve)",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    },
+    {
+      "id": "t006",
+      "time": "2026-12-14T21:48:46.570Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.15,
+      "price": 631.8,
+      "notional": 94.77,
+      "rationale": "ORCL AMC AI-infra beat (cloud/IaaS blowout, raised guides) — add QQQ as baseline AI/cloud proxy (ORCL outside mandate universe).",
+      "venue": "yahoo-last",
+      "mandateId": "baseline"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 51.015,
+      "positionsMark": 948.985,
+      "nav": 1000,
+      "returnPct": 0,
+      "note": "Migrated original book; funded at last available public quotes (weekend/crypto live)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 902.773,
+      "nav": 986.823,
+      "returnPct": -1.3177,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 889.8245,
+      "nav": 973.8745,
+      "returnPct": -2.6125,
+      "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 895.136,
+      "nav": 979.186,
+      "returnPct": -2.0814,
+      "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "day-3 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 943.6085,
+      "nav": 1027.6585,
+      "returnPct": 2.7659,
+      "note": "Day-3 14:00 PT mark. Cash close is the same chip bounce already logged at 10am (Nasdaq +4.1%, NVDA 137.77). Micron beat after the close (rev $63.61B, adj EPS $39.93, Q2 guide about $68B) and the stock fell about 4-5% AH — priced in, MU outside every sleeve. BTC ~45910 is the same bounce zone as 10am. No style fills."
+    },
+    {
+      "date": "2026-12-18",
+      "label": "day-4 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 952.55,
+      "nav": 1036.6,
+      "returnPct": 3.66,
+      "note": "Day-4 14:00 PT mark. Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92%, NVDA 141.22, TSLA 393.33). Micron still about -6% on the same sell-the-news; MU outside every sleeve. BTC ~45998 is back near the day-3 mark. No style fills."
+    },
+    {
+      "date": "2026-12-19",
+      "label": "day-5 14:00 PT mark",
+      "cash": 84.05,
+      "positionsMark": 960.145,
+      "nav": 1044.195,
+      "returnPct": 4.4195,
+      "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
+    }
+  ]
+}
