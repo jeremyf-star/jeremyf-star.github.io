@@ -44,6 +44,7 @@ Last NAV mark: **2026-12-18 ≈2:00pm PT** (equity regular close + live crypto).
 
 - **NO TRADE.** Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92% to 24,888, S&P +1.46%, NVDA 141.22 / +2.5%, TSLA 393.33 / +4.6%). Micron still about −6% on the same sell-the-news; MU is outside every sleeve. Cybersecurity names jumped, but CRWD/PANW/ZS are outside every sleeve. Anthropic’s Nasdaq-100 add is after the bell and outside the books. Williams/Hammack hike talk leaves the already-priced January hike in place; 10-year still near 4.98%. GLD 333.99 (−1.53%) is the same gold dip noted at 10am, not a defensive rewrite. BTC about $45,998 is back near the day-3 mark after the morning dip. Cadence marks only.
 - Cadence RTH day fills (15-min ticks, 6:30am–12:45pm PT): c10 **186** · c25 **156** · c100 **819**.
+- Sat Dec 19, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. US cash is closed; equity quotes are still Friday’s marks (NVDA 141.22, TSLA 393.33, SPY 727.39). Weekend recaps restate Friday’s three-day rebound, Micron’s sell-the-news, and the already-priced January hike — no new break. Crypto bounced overnight: BTC 47,277, ETH 1,563, SOL 60.26 vs day-4 marks 45,998 / 1,531 / 58.20. Coverage ties the move to short covering after Friday’s dip toward $44k, with no new catalyst; crypto-tilt and baseline already hold BTC/ETH/SOL. Cadence stays RTH-only. Not material enough to flag.
 
 ## Marks at day-4 14:00 PT (starting capital $1000 each)
 
