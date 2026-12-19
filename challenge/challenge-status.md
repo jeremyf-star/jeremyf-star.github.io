@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-18 ≈2:00pm PT** (equity regular close + live crypto). Prior cadence tip `c1486f8` (12:45 PT final RTH slice). Day fills: c10 **186** · c25 **156** · c100 **819**.
+Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**.
 
 ## Roster (8 sleeves)
 
@@ -47,24 +47,28 @@ Last NAV mark: **2026-12-18 ≈2:00pm PT** (equity regular close + live crypto).
 - Sat Dec 19, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. US cash is closed; equity quotes are still Friday’s marks (NVDA 141.22, TSLA 393.33, SPY 727.39). Weekend recaps restate Friday’s three-day rebound, Micron’s sell-the-news, and the already-priced January hike — no new break. Crypto bounced overnight: BTC 47,277, ETH 1,563, SOL 60.26 vs day-4 marks 45,998 / 1,531 / 58.20. Coverage ties the move to short covering after Friday’s dip toward $44k, with no new catalyst; crypto-tilt and baseline already hold BTC/ETH/SOL. Cadence stays RTH-only. Not material enough to flag.
 - Sat Dec 19, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Nothing new since 6am. US cash still closed; equities still Friday marks. Crypto held the same bounce: BTC 47,160, ETH 1,561, SOL 60.17 vs 6am 47,277 / 1,563 / 60.26. Still short-covering after Friday’s dip; no new catalyst. SEC tokenization relief for Equiniti/Bullish is outside the books. Cadence RTH-only. Not material enough to flag.
 
-## Marks at day-4 14:00 PT (starting capital $1000 each)
+## Session notes (day-5 mark, 2026-12-19 14:00 PT)
 
-| Account | Kind | NAV | Since start | Day vs day-3 |
+- **NO TRADE.** Weekend recaps restate Friday’s rebound and Micron sell-the-news. Four-state AI lawsuit vs Alphabet/Alibaba is outside the books. Crypto held the Saturday bounce already judged not material at 6am/10am (BTC 47,159, ETH 1,560, SOL 60.37) — still short-covering, no new catalyst. Equity marks are Friday last quotes. Cadence marks only.
+
+## Marks at day-5 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-4 |
 |---------|------|-----|-------------|--------------|
-| baseline | style | $1,036.60 | +3.66% | +0.87% |
-| index-only | style | $1,036.27 | +3.63% | +1.19% |
-| momentum-swing | style | $1,127.65 | +12.76% | +2.37% |
-| crypto-tilt | style | $1,008.31 | +0.83% | +1.04% |
-| defensive | style | $991.68 | −0.83% | −0.14% |
-| cadence-10 | cadence | $1,037.97 | +3.80% | +1.26% |
-| cadence-25 | cadence | $1,034.22 | +3.42% | +1.15% |
-| cadence-100 | cadence | $1,033.04 | +3.30% | +1.16% |
+| baseline | style | $1,044.20 | +4.42% | +0.73% |
+| index-only | style | $1,036.27 | +3.63% | 0.00% |
+| momentum-swing | style | $1,127.65 | +12.76% | 0.00% |
+| crypto-tilt | style | $1,032.29 | +3.23% | +2.38% |
+| defensive | style | $991.68 | −0.83% | 0.00% |
+| cadence-10 | cadence | $1,037.97 | +3.80% | 0.00% |
+| cadence-25 | cadence | $1,034.22 | +3.42% | 0.00% |
+| cadence-100 | cadence | $1,033.04 | +3.30% | 0.00% |
 
-**Combined NAV (8 sleeves):** $8,305.74 (+3.82% vs $8,000). Prior combined mark (day-3) was $8,212.91. Day change about +1.13%.
+**Combined NAV (8 sleeves):** $8,337.31 (+4.22% vs $8,000). Prior combined mark (day-4) was $8,305.74. Day change about +0.38%.
 
-## Key marks used (day-4 14:00 PT)
+## Key marks used (day-5 14:00 PT)
 
-Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:00 PM PT.
+US cash closed. Equity prints are Friday’s last valid quotes. Crypto is the live print near 2:00 PM PT.
 
 | Symbol | Mark |
 |--------|------|
@@ -79,8 +83,8 @@ Equity prints are the 1:00 PM PT regular close. Crypto is the live print near 2:
 | TLT | 80.34 |
 | SCHD | 34.19 |
 | QYLD | 17.12 |
-| BTC-USD | 45998.09 |
-| ETH-USD | 1530.94 |
-| SOL-USD | 58.20 |
+| BTC-USD | 47159.42 |
+| ETH-USD | 1560.22 |
+| SOL-USD | 60.37 |
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot

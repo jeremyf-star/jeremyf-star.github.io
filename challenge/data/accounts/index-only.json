@@ -139,6 +139,15 @@
       "nav": 1036.271,
       "returnPct": 3.6271,
       "note": "Day-4 14:00 PT mark. Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92%, NVDA 141.22, TSLA 393.33). Micron still about -6% on the same sell-the-news; MU outside every sleeve. BTC ~45998 is back near the day-3 mark. No style fills."
+    },
+    {
+      "date": "2026-12-19",
+      "label": "day-5 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1008.209,
+      "nav": 1036.271,
+      "returnPct": 3.6271,
+      "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
     }
   ]
 }
