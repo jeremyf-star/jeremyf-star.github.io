@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**.
+Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE** (tip still `dfc9dee`).
 
 ## Roster (8 sleeves)
 
@@ -50,6 +50,7 @@ Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live cry
 ## Session notes (day-5 mark, 2026-12-19 14:00 PT)
 
 - **NO TRADE.** Weekend recaps restate Friday’s rebound and Micron sell-the-news. Four-state AI lawsuit vs Alphabet/Alibaba is outside the books. Crypto held the Saturday bounce already judged not material at 6am/10am (BTC 47,159, ETH 1,560, SOL 60.37) — still short-covering, no new catalyst. Equity marks are Friday last quotes. Cadence marks only.
+- Sun Dec 20, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. US cash closed; equities still Friday marks. IRGC claims four Hormuz tankers on fire Saturday; Reuters could not verify. Oil and equity futures reopen 3:00 PM PT, so there is no public equity quote to trade. Crypto gave back part of Saturday’s bounce (BTC 46,412, ETH 1,529, SOL 60.16 vs day-5 47,159 / 1,560 / 60.37) after an OpenAI elliptic-curve math paper that does not break Bitcoin signatures. Nvidia neocloud KYC rules and Oracle’s Project Jupiter pipeline slip to May 2027 have no Sunday print. Cadence RTH-only. Not material enough to flag. Tip still `dfc9dee`.
 
 ## Marks at day-5 14:00 PT (starting capital $1000 each)
 
