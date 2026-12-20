@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE**. Sun 10:00 AM PT sweep: **NO TRADE**.
+Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE**. Sun 10:00 AM PT sweep: **NO TRADE**. Sun ~3:11 PM PT futures-reopen check: **NO TRADE**.
 
 ## Roster (8 sleeves)
 
@@ -56,6 +56,7 @@ Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live cry
 ## Session notes (day-6 mark, 2026-12-20 14:00 PT)
 
 - **NO TRADE.** Folded the 2pm news sweep into the official mark. Saturday’s IRGC four-tanker Hormuz claim is still unverified. Sunday IRGC claimed two more tankers hit mines in the western strait; Iran International said there was no independent confirmation. Reuters/UKMTO did confirm a Sunday drone strike on tankers SHT2 and Ophelia 1 at Iraq’s Basra ports, and Basra crude pumping was temporarily halted. That is a real oil headline, but at 2:00 PM PT CME futures were still Friday last (CL=F 80.69, BZ=F 87.80, ES=F 7372) and reopen at 3:00 PM PT, so there was no public equity or oil quote to trade. Crypto faded from Saturday’s bounce (BTC 46,378, ETH 1,536, SOL 59.47 vs day-5 47,159 / 1,560 / 60.37) on the same weekend giveback already logged at 6am/10am. Equity marks are Friday last quotes. Cadence marks only.
+- Sun Dec 20, ~3:11 PM PT futures-reopen check: **NO TRADE.** Books unchanged. Not published. CME timestamps advanced to the 3:00 PM PT reopen, but Yahoo still printed Friday settles with no 1-minute bars yet: ES=F 7372, NQ=F 28118.25, CL=F 80.69, BZ=F 87.80, GC=F 3677.9. Cash sleeve quotes still Friday last (SPY 727.39, QQQ 677.90, NVDA 141.22, GLD 333.99, TLT 80.34). Basra drone strike on SHT2/Ophelia 1 remains confirmed; Basra Oil Company later denied that crude exports halted. Saturday and Sunday IRGC Hormuz mine claims still unconfirmed. Crypto live BTC 46,243, ETH 1,536, SOL 59.22. No usable cash quote and no material futures gap. Cadence RTH-only. Official mark tip still `7096ae5`.
 
 ## Marks at day-6 14:00 PT (starting capital $1000 each)
 
