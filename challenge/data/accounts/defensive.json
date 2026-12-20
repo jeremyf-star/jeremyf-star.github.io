@@ -168,6 +168,15 @@
       "nav": 991.68,
       "returnPct": -0.832,
       "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
+    },
+    {
+      "date": "2026-12-20",
+      "label": "day-6 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 980.33,
+      "nav": 991.68,
+      "returnPct": -0.832,
+      "note": "Day-6 14:00 PT mark. Sunday: US cash closed, equity marks are Friday's last quotes. CME futures still Friday last at 2:00 PM PT (reopen 3:00 PM PT). Crypto live: BTC 46378, ETH 1536, SOL 59.47. Saturday Hormuz four-tanker claim still unverified; Sunday IRGC two-tanker mine claim also unconfirmed. Confirmed Basra drone strike on SHT2/Ophelia 1 halted Iraqi pumping, but no public equity/oil quote to trade. No style fills."
     }
   ]
 }

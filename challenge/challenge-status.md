@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE**. Sun 10:00 AM PT sweep: **NO TRADE** (official mark tip still `dfc9dee`).
+Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE**. Sun 10:00 AM PT sweep: **NO TRADE**.
 
 ## Roster (8 sleeves)
 
@@ -53,24 +53,28 @@ Last NAV mark: **2026-12-19 ≈2:00pm PT** (Friday equity last quotes + live cry
 - Sun Dec 20, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. US cash closed; equities still Friday marks. IRGC claims four Hormuz tankers on fire Saturday; Reuters could not verify. Oil and equity futures reopen 3:00 PM PT, so there is no public equity quote to trade. Crypto gave back part of Saturday’s bounce (BTC 46,412, ETH 1,529, SOL 60.16 vs day-5 47,159 / 1,560 / 60.37) after an OpenAI elliptic-curve math paper that does not break Bitcoin signatures. Nvidia neocloud KYC rules and Oracle’s Project Jupiter pipeline slip to May 2027 have no Sunday print. Cadence RTH-only. Not material enough to flag. Tip still `dfc9dee`.
 - Sun Dec 20, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Reassessed Saturday’s IRGC claim of four Hormuz tankers on fire: still unverified. Reuters had not confirmed as of Sunday morning; no vessel names, flags, or casualties; no matching UKMTO notice for those four; AFP found no mine strikes in ~200 attack reports. UKMTO’s Sunday warning is a separate Northern Arabian Gulf incident south of Al Faw, Iraq. Oil and equity futures still Friday last (CL=F 80.69, SPY 727.39, NVDA 141.22); CME reopens 3:00 PM PT, so there is no public equity quote to trade. Crypto recovered a bit from 6am (BTC 46,664, ETH 1,546, SOL 60.03) and is still below the day-5 marks. Cadence RTH-only. Not material enough to flag. Official mark tip still `dfc9dee`.
 
-## Marks at day-5 14:00 PT (starting capital $1000 each)
+## Session notes (day-6 mark, 2026-12-20 14:00 PT)
 
-| Account | Kind | NAV | Since start | Day vs day-4 |
+- **NO TRADE.** Folded the 2pm news sweep into the official mark. Saturday’s IRGC four-tanker Hormuz claim is still unverified. Sunday IRGC claimed two more tankers hit mines in the western strait; Iran International said there was no independent confirmation. Reuters/UKMTO did confirm a Sunday drone strike on tankers SHT2 and Ophelia 1 at Iraq’s Basra ports, and Basra crude pumping was temporarily halted. That is a real oil headline, but at 2:00 PM PT CME futures were still Friday last (CL=F 80.69, BZ=F 87.80, ES=F 7372) and reopen at 3:00 PM PT, so there was no public equity or oil quote to trade. Crypto faded from Saturday’s bounce (BTC 46,378, ETH 1,536, SOL 59.47 vs day-5 47,159 / 1,560 / 60.37) on the same weekend giveback already logged at 6am/10am. Equity marks are Friday last quotes. Cadence marks only.
+
+## Marks at day-6 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-5 |
 |---------|------|-----|-------------|--------------|
-| baseline | style | $1,044.20 | +4.42% | +0.73% |
+| baseline | style | $1,041.05 | +4.10% | −0.30% |
 | index-only | style | $1,036.27 | +3.63% | 0.00% |
 | momentum-swing | style | $1,127.65 | +12.76% | 0.00% |
-| crypto-tilt | style | $1,032.29 | +3.23% | +2.38% |
+| crypto-tilt | style | $1,016.91 | +1.69% | −1.49% |
 | defensive | style | $991.68 | −0.83% | 0.00% |
 | cadence-10 | cadence | $1,037.97 | +3.80% | 0.00% |
 | cadence-25 | cadence | $1,034.22 | +3.42% | 0.00% |
 | cadence-100 | cadence | $1,033.04 | +3.30% | 0.00% |
 
-**Combined NAV (8 sleeves):** $8,337.31 (+4.22% vs $8,000). Prior combined mark (day-4) was $8,305.74. Day change about +0.38%.
+**Combined NAV (8 sleeves):** $8,318.78 (+3.98% vs $8,000). Prior combined mark (day-5) was $8,337.31. Day change about −0.22% / −$18.53.
 
-## Key marks used (day-5 14:00 PT)
+## Key marks used (day-6 14:00 PT)
 
-US cash closed. Equity prints are Friday’s last valid quotes. Crypto is the live print near 2:00 PM PT.
+US cash closed. Equity prints are Friday’s last valid quotes. CME futures still Friday last at 2:00 PM PT. Crypto is the live print near 2:00 PM PT.
 
 | Symbol | Mark |
 |--------|------|
@@ -85,8 +89,8 @@ US cash closed. Equity prints are Friday’s last valid quotes. Crypto is the li
 | TLT | 80.34 |
 | SCHD | 34.19 |
 | QYLD | 17.12 |
-| BTC-USD | 47159.42 |
-| ETH-USD | 1560.22 |
-| SOL-USD | 60.37 |
+| BTC-USD | 46378.16 |
+| ETH-USD | 1535.88 |
+| SOL-USD | 59.47 |
 
 Window ends **2027-01-14** America/Los_Angeles. Live: https://fixler-fund.apps.grok.bot

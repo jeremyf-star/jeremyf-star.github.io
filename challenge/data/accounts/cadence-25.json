@@ -10638,6 +10638,15 @@
       "nav": 1034.219,
       "returnPct": 3.4219,
       "note": "Day-5 14:00 PT mark. Weekend — cadence RTH closed. Marks only at Friday last quotes; no cadence fills."
+    },
+    {
+      "date": "2026-12-20",
+      "label": "day-6 14:00 PT mark",
+      "cash": 5.3643,
+      "positionsMark": 1028.8547,
+      "nav": 1034.219,
+      "returnPct": 3.4219,
+      "note": "Day-6 14:00 PT mark. Weekend — cadence RTH closed. Marks only at Friday last quotes; no cadence fills."
     }
   ]
 }
