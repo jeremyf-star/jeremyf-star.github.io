@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live crypto). Prior cadence tip `c1486f8` (Fri 12:45 PT final RTH slice). Fri day fills: c10 **186** · c25 **156** · c100 **819**. Sun 6:00 AM PT sweep: **NO TRADE**. Sun 10:00 AM PT sweep: **NO TRADE**. Sun ~3:11 PM PT futures-reopen check: **NO TRADE**. Mon 6:00 AM PT sweep: **NO TRADE**. Mon 10:00 AM PT sweep: **NO TRADE** (official mark tip still `7096ae5`; last cadence tip `140a849`).
+Last NAV mark: **2026-12-21 ≈2:00pm PT** (Monday cash close + live crypto). Mon cadence final tip `49f6a42` (12:45 PT). Mon RTH fills: c10 **78** · c25 **156** · c100 **650**. Mon 6:00 AM / 10:00 AM / 2:00 PM sweeps: **NO TRADE**.
 
 ## Roster (8 sleeves)
 
@@ -59,6 +59,46 @@ Last NAV mark: **2026-12-20 ≈2:00pm PT** (Friday equity last quotes + live cry
 - Sun Dec 20, ~3:11 PM PT futures-reopen check: **NO TRADE.** Books unchanged. Not published. CME timestamps advanced to the 3:00 PM PT reopen, but Yahoo still printed Friday settles with no 1-minute bars yet: ES=F 7372, NQ=F 28118.25, CL=F 80.69, BZ=F 87.80, GC=F 3677.9. Cash sleeve quotes still Friday last (SPY 727.39, QQQ 677.90, NVDA 141.22, GLD 333.99, TLT 80.34). Basra drone strike on SHT2/Ophelia 1 remains confirmed; Basra Oil Company later denied that crude exports halted. Saturday and Sunday IRGC Hormuz mine claims still unconfirmed. Crypto live BTC 46,243, ETH 1,536, SOL 59.22. No usable cash quote and no material futures gap. Cadence RTH-only. Official mark tip still `7096ae5`.
 - Mon Dec 21, 6:00 AM PT: **NO TRADE.** Books unchanged. Not published. Premarket quotes now print: SPY 731.14, QQQ 679.31, NVDA 143.40, TSLA 399.41, ORCL 124.60, GLD 332.11, TLT 80.07 vs Friday 727.39 / 677.90 / 141.22 / 393.33 / 120.46 / 333.99 / 80.34. ES=F 7408 (+0.5%), CL=F 81.75 (+1.3%). Senate unanimously passed chip-export curbs Sunday; House may vote Monday. NVDA is bid anyway (~+1.5–2%), so this is not a sell. UKMTO confirmed a bulk carrier and a tanker hit by projectiles in Hormuz late Sunday; IRGC mine claims still unverified. Basra strike remains confirmed; Basra Oil denied an export halt. Crypto faded: BTC 45,130, ETH 1,489, SOL 57.75 vs day-6 46,378 / 1,536 / 59.47 — weekend giveback plus ETF-outflow tape, no new structural break; sleeves already hold the coins. Cadence RTH-only; 6:00 AM tick skipped as pre-open. Official mark tip still `7096ae5`.
 - Mon Dec 21, 10:00 AM PT: **NO TRADE.** Books unchanged. Not published. Cash is open: SPY 730.74, QQQ 676.04, NVDA 142.15, TSLA 395.11, ORCL 121.95, GLD 331.62, TLT 79.99 vs Friday 727.39 / 677.90 / 141.22 / 393.33 / 120.46 / 333.99 / 80.34. Open was higher; AI names faded from the open but remain bid vs Friday. House chip-export vote delayed after a procedural error; next session 4:00 PM ET — not a sell while NVDA is still green. UKMTO Hormuz projectile hits and the Basra strike remain the same confirmed Sunday incidents; no new export halt. Oil CL=F 81.28. Crypto extended the fade: BTC 44,819, ETH 1,479, SOL 57.17 vs 6am 45,130 / 1,489 / 57.75 — same ETF-outflow tape, no new structural break; sleeves already hold the coins. Cadence not re-run this turn (10:00 tick already at `140a849`; day fills 45/90/375). Official mark tip still `7096ae5`.
+
+## Session notes (day-7 mark, 2026-12-21 14:00 PT)
+
+- **NO TRADE.** Folded the 2pm news sweep into the official mark. House passed the Export Controls Modernization Act 331–0; it goes to the president. NVDA closed 141.44 (+0.16% vs Friday 141.22), so that is not a sell. IRGC said it would try to break the US naval blockade; oil stayed in the same range and no sleeve holds crude. Crypto live: BTC 44,872, ETH 1,475.97, SOL 57.60 vs day-6 46,378 / 1,536 / 59.47 — the same fade already logged at 6am and 10am, sleeves already hold the coins. Cash close: SPY 731.48, QQQ 677.99, TSLA 391.54, ORCL 120.98, GLD 331.29, TLT 79.98. Cadence RTH already finished (day fills 78/156/650, tip `49f6a42`). No style fills.
+
+## Marks at day-7 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-6 |
+|---------|------|-----|-------------|--------------|
+| baseline | style | $1,033.43 | +3.34% | −0.73% |
+| index-only | style | $1,039.65 | +3.96% | +0.33% |
+| momentum-swing | style | $1,127.96 | +12.80% | +0.03% |
+| crypto-tilt | style | $984.25 | −1.57% | −3.21% |
+| defensive | style | $986.70 | −1.33% | −0.50% |
+| cadence-10 | cadence | $1,043.41 | +4.34% | +0.52% |
+| cadence-25 | cadence | $1,039.92 | +3.99% | +0.55% |
+| cadence-100 | cadence | $1,038.78 | +3.88% | +0.56% |
+
+**Combined NAV (8 sleeves):** $8,294.10 (+3.68% vs $8,000). Prior combined mark (day-6) was $8,318.78. Day change about −0.30% / −$24.69.
+
+## Key marks used (day-7 14:00 PT)
+
+Equity prints are Monday’s cash close (21:00 UTC). Crypto is the live print near 2:00 PM PT (22:00 UTC).
+
+| Symbol | Mark |
+|--------|------|
+| SPY | 731.48 |
+| QQQ | 677.99 |
+| IWM | 267.59 |
+| NVDA | 141.44 |
+| TSLA | 391.54 |
+| XLK | 168.59 |
+| ORCL | 120.98 |
+| GLD | 331.29 |
+| TLT | 79.98 |
+| SCHD | 34.19 |
+| QYLD | 17.00 |
+| BTC-USD | 44872 |
+| ETH-USD | 1475.97 |
+| SOL-USD | 57.60 |
 
 ## Marks at day-6 14:00 PT (starting capital $1000 each)
 

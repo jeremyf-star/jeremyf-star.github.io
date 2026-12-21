@@ -12519,6 +12519,15 @@
       "nav": 1034.219,
       "returnPct": 3.4219,
       "note": "Day-6 14:00 PT mark. Weekend — cadence RTH closed. Marks only at Friday last quotes; no cadence fills."
+    },
+    {
+      "date": "2026-12-21",
+      "label": "day-7 14:00 PT mark",
+      "cash": 5.3643,
+      "positionsMark": 1034.5573,
+      "nav": 1039.9216,
+      "returnPct": 3.9922,
+      "note": "Day-7 14:00 PT mark. Cash close: SPY 731.48, QQQ 677.99, NVDA 141.44, TSLA 391.54, ORCL 120.98, GLD 331.29, TLT 79.98. House passed chip-export curbs 331-0; NVDA closed +0.16% vs Friday, so not a sell. IRGC blockade threat is the same Hormuz tape; no oil sleeve. Crypto live: BTC 44872, ETH 1475.97, SOL 57.60 vs day-6 46378/1536/59.47 — continuation of the fade already judged not a structural break at 6am/10am. No style fills. Cadence marks only (Mon RTH done, tip 49f6a42)."
     }
   ]
 }
