@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-21 ≈2:00pm PT** (Monday cash close + live crypto). Mon cadence final tip `49f6a42` (12:45 PT). Mon RTH fills: c10 **78** · c25 **156** · c100 **650**. Mon 6:00 AM / 10:00 AM / 2:00 PM sweeps: **NO TRADE**.
+Last NAV mark: **2026-12-21 ≈2:00pm PT** (Monday cash close + live crypto). Combined **$8,294.10**. Mon cadence final tip `49f6a42`. Tue 6:00 AM PT sweep: **TRADE** — momentum-swing sold 1 NVDA at 134.1699 premarket. Official mark tip still `88747b2`.
 
 ## Roster (8 sleeves)
 
@@ -63,6 +63,7 @@ Last NAV mark: **2026-12-21 ≈2:00pm PT** (Monday cash close + live crypto). Mo
 ## Session notes (day-7 mark, 2026-12-21 14:00 PT)
 
 - **NO TRADE.** Folded the 2pm news sweep into the official mark. House passed the Export Controls Modernization Act 331–0; it goes to the president. NVDA closed 141.44 (+0.16% vs Friday 141.22), so that is not a sell. IRGC said it would try to break the US naval blockade; oil stayed in the same range and no sleeve holds crude. Crypto live: BTC 44,872, ETH 1,475.97, SOL 57.60 vs day-6 46,378 / 1,536 / 59.47 — the same fade already logged at 6am and 10am, sleeves already hold the coins. Cash close: SPY 731.48, QQQ 677.99, TSLA 391.54, ORCL 120.98, GLD 331.29, TLT 79.98. Cadence RTH already finished (day fills 78/156/650, tip `49f6a42`). No style fills.
+- Tue Dec 22, 6:00 AM PT: **TRADE.** Momentum-swing sold 1 NVDA at premarket 134.1699 (t009, notional 134.1699, 6:00:58 AM PT). Cash now 149.6199. Holds TSLA / XLK / ORCL. Overnight the market repriced the chip-export bill that NVDA shrugged off Monday: NVDA premarket 134.17 vs Monday close 141.44 (−5.1%), QQQ 668.77 (−1.4%), XLK 164.27 (−2.6%), NQ=F 27766 (−1.5%), SOXX 139.65 (−5.3%), AMD 476.50 (−5.6%). House 331–0 sent S.6088 to Trump; still unsigned; China warned of countermeasures. Baseline keeps its 1 NVDA as the control arm. Index-only stays in SPY/QQQ/IWM (SPY 727.99, −0.5%). Crypto flat vs the mark (BTC 45,234, ETH 1,472, SOL 57.33). Defensive holds through the risk-off tape (GLD 328.43, TLT 79.86). Oil up hard (CL=F 84.92, +4.0%) on Hormuz/shipping headlines; no sleeve holds crude. Cadence not run (RTH-only; first tick 6:30 AM PT). Official day-7 mark still `88747b2` / $8,294.10 until the 2pm mark.
 
 ## Marks at day-7 14:00 PT (starting capital $1000 each)
 

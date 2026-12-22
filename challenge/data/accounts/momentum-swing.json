@@ -25,17 +25,10 @@
       "XLF",
       "ORCL"
     ],
-    "statusNote": "ORCL AMC beat — added ORCL; exited AMD."
+    "statusNote": "Sold NVDA premarket on chip-export selloff; holds TSLA / XLK / ORCL."
   },
-  "cash": 15.45,
+  "cash": 149.6199,
   "positions": [
-    {
-      "symbol": "NVDA",
-      "qty": 1,
-      "avgCost": 127.53,
-      "costBasis": 127.53,
-      "assetClass": "equity"
-    },
     {
       "symbol": "TSLA",
       "qty": 1,
@@ -153,6 +146,18 @@
       "notional": 122.136,
       "rationale": "ORCL AMC: Adj EPS $2.04 vs $1.89, rev $22.09B (+38% y/y), cloud +80%/IaaS +146%, Q3 guide above Street; AH ~$101.8 — add to existing ORCL long on print.",
       "venue": "yahoo-last",
+      "mandateId": "momentum-swing"
+    },
+    {
+      "id": "t009",
+      "time": "2026-12-22T14:00:58.346Z",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 1,
+      "price": 134.1699,
+      "notional": 134.1699,
+      "rationale": "Premarket NVDA ~-5% after House passed chip-export curbs; momentum sleeve exits the weak name. Bill still unsigned.",
+      "venue": "yahoo-premarket",
       "mandateId": "momentum-swing"
     }
   ],
