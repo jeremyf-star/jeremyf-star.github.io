@@ -166,6 +166,15 @@
       "nav": 984.2539,
       "returnPct": -1.5746,
       "note": "Day-7 14:00 PT mark. Cash close: SPY 731.48, QQQ 677.99, NVDA 141.44, TSLA 391.54, ORCL 120.98, GLD 331.29, TLT 79.98. House passed chip-export curbs 331-0; NVDA closed +0.16% vs Friday, so not a sell. IRGC blockade threat is the same Hormuz tape; no oil sleeve. Crypto live: BTC 44872, ETH 1475.97, SOL 57.60 vs day-6 46378/1536/59.47 — continuation of the fade already judged not a structural break at 6am/10am. No style fills. Cadence marks only (Mon RTH done, tip 49f6a42)."
+    },
+    {
+      "date": "2026-12-22",
+      "label": "day-8 14:00 PT mark",
+      "cash": 67.5399,
+      "positionsMark": 972.9396,
+      "nav": 1040.4795,
+      "returnPct": 4.048,
+      "note": "Day-8 14:00 PT mark. Cash close: SPY 728.70, QQQ 669.19, IWM 265.58, NVDA 134.93, TSLA 392.16, XLK 164.74, ORCL 118.06, GLD 329.68, TLT 79.88, SCHD 34.34, QYLD 16.89. Chip-export selloff already traded at 6am (momentum sold 1 NVDA at 134.1699); close NVDA -4.6% vs Monday is the same tape. S&P AA- and Conference Board 92.2 already logged at 10am. Huang chip-rental podcast and unsigned-bill veto talk did not reverse NVDA. Crypto live squeeze: BTC 47979.96, ETH 1548.45, SOL 61.15 vs day-7 44872/1475.97/57.60 — short covering, no confirmed catalyst; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Tue RTH done, fills 78/156/650, tip 5ec629f)."
     }
   ]
 }
