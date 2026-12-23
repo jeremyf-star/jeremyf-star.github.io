@@ -251,6 +251,15 @@
       "nav": 1107.6519,
       "returnPct": 10.7652,
       "note": "Day-8 14:00 PT mark. Cash close: SPY 728.70, QQQ 669.19, IWM 265.58, NVDA 134.93, TSLA 392.16, XLK 164.74, ORCL 118.06, GLD 329.68, TLT 79.88, SCHD 34.34, QYLD 16.89. Chip-export selloff already traded at 6am (momentum sold 1 NVDA at 134.1699); close NVDA -4.6% vs Monday is the same tape. S&P AA- and Conference Board 92.2 already logged at 10am. Huang chip-rental podcast and unsigned-bill veto talk did not reverse NVDA. Crypto live squeeze: BTC 47979.96, ETH 1548.45, SOL 61.15 vs day-7 44872/1475.97/57.60 — short covering, no confirmed catalyst; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Tue RTH done, fills 78/156/650, tip 5ec629f)."
+    },
+    {
+      "date": "2026-12-23",
+      "label": "day-9 14:00 PT mark",
+      "cash": 149.6199,
+      "positionsMark": 962.349,
+      "nav": 1111.9689,
+      "returnPct": 11.1969,
+      "note": "Day-9 14:00 PT mark. Cash close: SPY 734.44, QQQ 677.26, IWM 266.77, NVDA 140.81, TSLA 394.02, XLK 166.81, ORCL 117.82, GLD 331.31, TLT 79.89, SCHD 34.51, QYLD 17.02. NVDA +4.4% vs Tuesday recouped most of the chip-export selloff; Trump still has not signed S.6088. Bessent/Greer 6-month Busan truce extension landed after the cash close. Momentum stays flat NVDA and does not rebuy. Crypto live: BTC 46934.83, ETH 1519.41, SOL 58.88 vs day-8 47979.96/1548.45/61.15 — still the PCE giveback, sleeves already hold the coins. No new style fills this pass. Cadence marks only (Wed RTH done, fills 78/156/650, tip 3ce3c89)."
     }
   ]
 }

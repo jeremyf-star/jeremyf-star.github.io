@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-22 ≈2:00pm PT** (Tuesday cash close + live crypto). Combined **$8,303.01**. Tue cadence final tip `5ec629f`. Tue 6:00 AM PT sweep: **TRADE** — momentum-swing sold 1 NVDA at 134.1699 premarket. Tue 10:00 AM PT sweep: **NO TRADE**. Tue 2:00 PM PT mark: **NO TRADE**. Wed 6:00 AM PT sweep: **NO TRADE**. Wed 10:00 AM PT sweep: **NO TRADE**. Official mark stays Day-8 `$8,303.01` until 2:00 PM PT.
+Last NAV mark: **2026-12-23 ≈2:00pm PT** (Wednesday cash close + live crypto). Combined **$8,330.25**. Wed cadence final tip `3ce3c89`. Wed 6:00 AM PT sweep: **NO TRADE**. Wed 10:00 AM PT sweep: **NO TRADE**. Wed 2:00 PM PT mark: **NO TRADE**. Latest style fill remains Tue momentum-swing SELL 1 NVDA at 134.1699 (t009).
 
 ## Roster (8 sleeves)
 
@@ -71,6 +71,46 @@ Last NAV mark: **2026-12-22 ≈2:00pm PT** (Tuesday cash close + live crypto). C
 - **NO TRADE.** Folded the 2pm news sweep into the official mark. Tuesday style fill remains the 6:00 AM PT momentum-swing sale of 1 NVDA at 134.1699 (t009). Cash close is the same chip-export selloff: Nasdaq −1.08%, S&P −0.42%, NVDA 134.93 (−4.6% vs Monday 141.44), QQQ 669.19, XLK 164.74, SPY 728.70, AMD 475.64, SOXX 140.61. S&P AA− and Conference Board 92.2 were already judged at 10am. Huang’s No Priors chip-rental comments and after-hours NVDA ~135.4–135.7 did not reverse the close; momentum does not rebuy. Trump still has not signed S.6088; veto/MATCH-Act pushback is unsigned-bill risk, not a fill. Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. TSLA 392.16 (+0.16%) is flat; ORCL 118.06 (−2.4%) recovered from the 10am 116.57 print on the same AI-spend tape. Crypto squeezed after 10am: BTC 47,979.96, ETH 1,548.45, SOL 61.15 vs day-7 44,872 / 1,475.97 / 57.60 and vs 10am ~45,019 / 1,461 / 56.92 — short covering off ~$44,500, no confirmed catalyst, ETF outflows still the backdrop, Wednesday PCE next. Crypto-tilt and baseline already hold the coins. Defensive holds (GLD 329.68, TLT 79.88, SCHD 34.34, QYLD 16.89). Cadence RTH finished (day fills 78/156/650, trades.length 1112/1189/5550, tip `5ec629f`). No new style fills this pass.
 - Wed Dec 23, 6:00 AM PT: **NO TRADE.** Books unchanged. Premarket is a hold tape, not a new break. Headline PCE 3.8% vs 3.7% expected; core 3.4% is a three-year high. Futures barely moved: ES=F 7385.5, NQ=F 27755.75 (−0.2%). Premarket last bars: SPY 728.79, QQQ 667.73, NVDA 134.28, TSLA 389.98, XLK 163.73, ORCL 117.19 vs Tuesday closes 728.70 / 669.19 / 134.93 / 392.16 / 164.74 / 118.06. Trump told the WSJ the chip bill could drive stocks down and “likely cause a large-scale trade war”; still unsigned, next signing window 4:00 PM ET. Momentum stays flat NVDA and does not rebuy on veto talk while NVDA is still near Tuesday’s −4.6% close. Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. China rare-earth retaliation talk lifted MP/USAR; those names are outside every sleeve. Oil CL=F 82.00 (−2.8%) after Trump said no immediate Iran action; no crude sleeve. Crypto gave back the Tuesday squeeze: BTC 46,880, ETH 1,507, SOL 58.58 vs Day-8 47,980 / 1,548 / 61.15 after an overnight Anthropic quantum-notes spike toward $49k. Sleeves already hold the coins. Defensive holds (GLD 327.41, TLT 79.91). Cadence not run (RTH-only; first tick 6:30 AM PT). Official mark stays Day-8 `$8,303.01` / `6a22a65`.
 - Wed Dec 23, 10:00 AM PT: **NO TRADE.** Books unchanged. Cash session is a hold tape after the 6am PCE print. Live quotes ~10:01 AM PT: SPY 731.41, QQQ 673.92, IWM 265.62, NVDA 138.46, TSLA 394.18, XLK 165.47, ORCL 117.49 vs Tuesday closes 728.70 / 669.19 / 265.58 / 134.93 / 392.16 / 164.74 / 118.06. NVDA recovered about +2.6% from Tuesday’s −4.6% close on dip-buying and Trump’s still-unsigned chip bill; that is a partial bounce, not a new break. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL) and does not rebuy while S.6088 is unsigned and the original sell thesis is still live. Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. New home sales 562k vs ~650k expected is a housing miss; no sleeve holds homebuilders. Rare-earth names (MP/USAR) jumped on China retaliation talk; those names are outside every sleeve. SpaceX Starship and Anthropic equity pops are outside the books. Unconfirmed SpaceX–NVDA 2027 chip-buy chatter is not a fill. Oil CL=F 81.32 (−3.6% vs 84.34); no crude sleeve. Crypto is flat vs 6am: BTC 46,882, ETH 1,513, SOL 59.09 vs 6am 46,880 / 1,507 / 58.58 and vs Day-8 47,980 / 1,548 / 61.15. Sleeves already hold the coins. Defensive holds (GLD 330.43, TLT 79.74, SCHD 34.48, QYLD 16.99). Cadence not re-run (10:00 tick already at `35de4d7`; day fills 45/90/375; trades.length 1220/1279/6017). Official mark stays Day-8 `$8,303.01` / `6a22a65`.
+
+## Session notes (day-9 mark, 2026-12-23 14:00 PT)
+
+- **NO TRADE.** Folded the 2pm news sweep into the official mark. Wednesday style books stayed unchanged after the 6am and 10am NO TRADE sweeps. Latest style fill remains Tuesday’s 6:00 AM PT momentum-swing sale of 1 NVDA at 134.1699 (t009). Cash close: S&P 500 +0.82% to 7,378.44, Nasdaq +1.14% to 25,028.96, Dow +0.65%. Sleeve marks: SPY 734.44, QQQ 677.26, IWM 266.77, NVDA 140.81 (+4.4% vs Tuesday 134.93), TSLA 394.02, XLK 166.81, ORCL 117.82, GLD 331.31, TLT 79.89, SCHD 34.51, QYLD 17.02. NVDA recouped most of Tuesday’s chip-export selloff on dip-buying and Trump’s continued hesitation; S.6088 is still unsigned after the 4:00 PM ET farm-bill signing window. That rebound is the same bounce already judged incomplete at 10am, now more complete, and it does not reverse the Tuesday sale while the bill is still on the desk. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL) and does not rebuy. Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. After the cash close (~1:03–1:05 PM PT), Bessent and Greer announced a six-month extension of the Busan trade truce to July 10, 2027. That is a new US-China headline, but it is the tariff/rare-earth truce, not a resolution of the chip-export bill, and it is not a fill. Hot PCE (headline 3.8%, core 3.4%) and the priced January hike were already logged at 6am. Crypto live ~2:01 PM PT: BTC 46,934.83, ETH 1,519.41, SOL 58.88 vs Day-8 47,979.96 / 1,548.45 / 61.15 and vs 10am 46,882 / 1,513 / 59.09 — still the PCE giveback, no new structural break; sleeves already hold the coins. Defensive holds. Cadence RTH finished (day fills 78/156/650, trades.length 1295/1345/6363, tip `3ce3c89`). No new style fills this pass.
+
+## Marks at day-9 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-8 |
+|---------|------|-----|-------------|--------------|
+| baseline | style | $1,036.81 | +3.68% | +0.39% |
+| index-only | style | $1,040.86 | +4.09% | +0.85% |
+| momentum-swing | style | $1,111.97 | +11.20% | +0.39% |
+| crypto-tilt | style | $1,017.41 | +1.74% | −2.22% |
+| defensive | style | $988.42 | −1.16% | +0.37% |
+| cadence-10 | cadence | $1,047.88 | +4.79% | +1.25% |
+| cadence-25 | cadence | $1,044.00 | +4.40% | +0.81% |
+| cadence-100 | cadence | $1,042.89 | +4.29% | +0.81% |
+
+**Combined NAV (8 sleeves):** $8,330.25 (+4.13% vs $8,000). Prior combined mark (day-8) was $8,303.01. Day change about +0.33% / +$27.24.
+
+## Key marks used (day-9 14:00 PT)
+
+Equity prints are Wednesday’s cash close (21:00 UTC / 1:00 PM PT; ORCL 1:04 PM PT). Crypto is the live print near 2:00 PM PT (22:01 UTC).
+
+| Symbol | Mark |
+|--------|------|
+| SPY | 734.44 |
+| QQQ | 677.26 |
+| IWM | 266.77 |
+| NVDA | 140.81 |
+| TSLA | 394.02 |
+| XLK | 166.81 |
+| ORCL | 117.82 |
+| GLD | 331.31 |
+| TLT | 79.89 |
+| SCHD | 34.51 |
+| QYLD | 17.02 |
+| BTC-USD | 46934.83 |
+| ETH-USD | 1519.41 |
+| SOL-USD | 58.88 |
 
 ## Marks at day-8 14:00 PT (starting capital $1000 each)
 
