@@ -2,7 +2,7 @@
 
 Last structural update: **2026-12-15 ≈3:51pm PT** — bakeoff eliminated; **8 sleeves** only; cadence timer **15 min**.
 
-Last NAV mark: **2026-12-24 ≈2:00pm PT** (Thursday Christmas Eve early close + live crypto). Combined **$8,406.43**. Thu cadence final tip `60bcf50`. Thu 6:00 AM PT sweep: **NO TRADE**. Thu 10:00 AM PT sweep: **NO TRADE**. Thu 2:00 PM PT mark: **NO TRADE**. Fri 6:00 AM PT sweep: **NO TRADE**. Fri 10:00 AM PT sweep: **NO TRADE**. Latest style fill remains Tue momentum-swing SELL 1 NVDA at 134.1699 (t009). Official mark stays Day-10 `$8,406.43` until the 2:00 PM PT mark.
+Last NAV mark: **2026-12-25 ≈2:00pm PT** (Friday Christmas holiday; Thursday early-close equities + live crypto). Combined **$8,430.87**. Thu cadence final tip `60bcf50`. Fri cadence fills **0**. Fri 6:00 AM PT sweep: **NO TRADE**. Fri 10:00 AM PT sweep: **NO TRADE**. Fri 2:00 PM PT mark: **NO TRADE**. Latest style fill remains Tue momentum-swing SELL 1 NVDA at 134.1699 (t009).
 
 ## Roster (8 sleeves)
 
@@ -83,6 +83,46 @@ Last NAV mark: **2026-12-24 ≈2:00pm PT** (Thursday Christmas Eve early close +
 - **NO TRADE.** Folded the 2pm news sweep into the official mark. Thursday style books stayed unchanged after the 6am and 10am NO TRADE sweeps. Latest style fill remains Tuesday’s 6:00 AM PT momentum-swing sale of 1 NVDA at 134.1699 (t009). Christmas Eve early close: S&P 500 +0.71% to 7,430.93, Nasdaq +0.63% to 25,187.15, Dow +0.86% to 50,539.15. Sleeve marks: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83 (+0.72% vs Wednesday 140.81), TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. Trump told NBC he will sign S.6088 and will not veto; the bill is still unsigned at 2pm. NVDA closed green and slipped only to about 140.86 after hours, so that confirmation is not a new sell and not a rebuy. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL). Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. AMD 481.10 (−1.3%) and SOXX 141.76 (−1.0%) lagged into the close; AMD is in the momentum universe but not held. China restated countermeasure threats; that is unsigned-bill risk, not a fill. Crypto live ~2:01 PM PT: BTC 48,574.28, ETH 1,548.24, SOL 60.40 vs Day-9 46,934.83 / 1,519.41 / 58.88 and vs 10am 49,514 / 1,570 / 61.06 — the bounce held after a fade from the 10am print, still ahead of Friday’s Deribit expiry; sleeves already hold the coins. Defensive holds. Cadence RTH finished (day fills 42/84/350, trades.length 1395/1429/6800, tip `60bcf50`). No new style fills this pass.
 - Fri Dec 25, 6:00 AM PT: **NO TRADE.** Books unchanged. Christmas Day: NYSE/Nasdaq shut; next cash session Monday Dec 28. Equity quotes are still Thursday’s early close (SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08); NVDA’s last AH print was ~140.86 Thursday evening. No live US equity quote, so no equity fill. S.6088 is still unsigned: Trump said Thursday evening he would read it overnight and sign it, but Friday coverage still uses future tense and the enrolled bill remains awaiting signature. That is not a new sell and not a rebuy. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL). Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. China restated countermeasure talk Friday; unsigned-bill risk, not a fill. Crypto live ~6:00 AM PT: BTC 49,737.37, ETH 1,587.94, SOL 61.57 vs Day-10 48,574.28 / 1,548.24 / 60.40 — BTC tagged ~$50k overnight after Deribit settled the Christmas expiry at $49,697; sleeves already hold the coins, and a holiday bounce through a round number is not a new structural break. Defensive holds. Cadence not run (holiday; next RTH Monday 6:30 AM PT). Official mark stays Day-10 `$8,406.43` / `e6da5c4`.
 - Fri Dec 25, 10:00 AM PT: **NO TRADE.** Books unchanged. Christmas Day cash still shut. Equity quotes remain Thursday’s early close (SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08). No live US equity quote, so no equity fill. S.6088 is still unsigned: White House briefings still list the Dec 23 farm bill as the latest signing, Congress-tracking records still show Presented to President on Dec 21, and Friday coverage through late morning ET found no signing. That is not a new sell and not a rebuy. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL). Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. China’s Commerce Ministry restated “resolute countermeasures” Friday and Asian cash that stayed open slipped (Nikkei −0.6%, Shanghai about −0.4% to −0.8%); unsigned-bill risk, not a fill. Crypto live ~10:01 AM PT: BTC 49,390.25, ETH 1,570.74, SOL 60.85 vs 6am 49,737.37 / 1,587.94 / 61.57 and vs Day-10 48,574.28 / 1,548.24 / 60.40 — BTC tagged about $50.6k–$50.9k after the Deribit settle, then faded back through $50k in thin holiday trade; sleeves already hold the coins, and a round-trip through a round number is not a new structural break. Defensive holds. Cadence not run (holiday; next RTH Monday 6:30 AM PT). Official mark stays Day-10 `$8,406.43` / `e6da5c4`.
+
+## Session notes (day-11 mark, 2026-12-25 14:00 PT)
+
+- **NO TRADE.** Folded the 2pm news sweep into the official mark. Friday style books stayed unchanged after the 6am and 10am NO TRADE sweeps. Latest style fill remains Tuesday’s 6:00 AM PT momentum-swing sale of 1 NVDA at 134.1699 (t009). Christmas Day: NYSE/Nasdaq shut. Equity marks are Thursday’s early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. No live US equity quote, so no equity fill. S.6088 is still unsigned at 2pm: White House briefings still list the Dec 23 farm bill as the latest signing, and tracking records still show Presented to President on Dec 21. That is not a new sell and not a rebuy. Momentum stays flat NVDA (cash 149.6199; holds TSLA / XLK / ORCL). Baseline keeps control NVDA. Index-only stays in SPY/QQQ/IWM. China’s Friday countermeasure talk and the thin Asia slip already logged at 10am remain unsigned-bill risk, not a fill. Crypto live ~2:00 PM PT: BTC 49,767.92, ETH 1,585.40, SOL 61.18 vs Day-10 48,574.28 / 1,548.24 / 60.40 and vs 10am 49,390.25 / 1,570.74 / 60.85 — recovered from the 10am fade after tagging about $50.6k–$50.9k; sleeves already hold the coins, and a holiday round-trip through a round number is not a new structural break. Defensive holds. Cadence not run (holiday; Friday fills 0; next RTH Monday 6:30 AM PT). No new style fills this pass.
+
+## Marks at day-11 14:00 PT (starting capital $1000 each)
+
+| Account | Kind | NAV | Since start | Day vs day-10 |
+|---------|------|-----|-------------|--------------|
+| baseline | style | $1,048.78 | +4.88% | +0.26% |
+| index-only | style | $1,047.49 | +4.75% | 0.00% |
+| momentum-swing | style | $1,118.59 | +11.86% | 0.00% |
+| crypto-tilt | style | $1,065.84 | +6.58% | +2.08% |
+| defensive | style | $990.95 | −0.91% | 0.00% |
+| cadence-10 | cadence | $1,055.99 | +5.60% | 0.00% |
+| cadence-25 | cadence | $1,052.16 | +5.22% | 0.00% |
+| cadence-100 | cadence | $1,051.08 | +5.11% | 0.00% |
+
+**Combined NAV (8 sleeves):** $8,430.87 (+5.39% vs $8,000). Prior combined mark (day-10) was $8,406.43. Day change about +0.29% / +$24.44.
+
+## Key marks used (day-11 14:00 PT)
+
+Equity prints are Thursday’s Christmas Eve early close (18:00 UTC / 10:00 AM PT; ORCL 18:02 UTC). Crypto is the live print near 2:00 PM PT (22:00 UTC).
+
+| Symbol | Mark |
+|--------|------|
+| SPY | 740.23 |
+| QQQ | 680.84 |
+| IWM | 268.07 |
+| NVDA | 141.83 |
+| TSLA | 393.52 |
+| XLK | 167.56 |
+| ORCL | 120.04 |
+| GLD | 332.44 |
+| TLT | 79.67 |
+| SCHD | 34.82 |
+| QYLD | 17.08 |
+| BTC-USD | 49767.92 |
+| ETH-USD | 1585.40 |
+| SOL-USD | 61.18 |
 
 ## Marks at day-10 14:00 PT (starting capital $1000 each)
 

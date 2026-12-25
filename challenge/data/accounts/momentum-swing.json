@@ -269,6 +269,15 @@
       "nav": 1118.5879,
       "returnPct": 11.8588,
       "note": "Day-10 14:00 PT mark. Christmas Eve early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. S&P +0.71% to 7430.93, Nasdaq +0.63% to 25187.15. Trump said he will sign S.6088 and will not veto; bill still unsigned. NVDA closed +0.72% then ~140.86 AH; momentum stays flat NVDA and does not rebuy. Crypto live: BTC 48574.28, ETH 1548.24, SOL 60.40 vs day-9 46934.83/1519.41/58.88 — bounce held after a fade from the 10am ~49514 print; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Thu RTH done, fills 42/84/350, tip 60bcf50)."
+    },
+    {
+      "date": "2026-12-25",
+      "label": "day-11 14:00 PT mark",
+      "cash": 149.6199,
+      "positionsMark": 968.968,
+      "nav": 1118.5879,
+      "returnPct": 11.8588,
+      "note": "Day-11 14:00 PT mark. Christmas Day: US cash shut; equity marks are Thursday's early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. S.6088 still unsigned. Crypto live: BTC 49767.92, ETH 1585.4, SOL 61.18 vs day-10 48574.28/1548.24/60.40 — recovered from the 10am fade after tagging ~$50.6k-$50.9k; sleeves already hold the coins. No new style fills this pass. Cadence not run (holiday; Friday fills 0)."
     }
   ]
 }
