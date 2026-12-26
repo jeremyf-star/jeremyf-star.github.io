@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "name": "Index Only",
+    "brand": "FIXLER",
+    "accountId": "index-only",
+    "startingCapital": 1000,
+    "currency": "USD",
+    "challengeStart": "2026-12-14",
+    "challengeEnd": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "version": 2,
+    "notes": "ETF-only sleeve. Low turnover."
+  },
+  "mandate": {
+    "id": "index-only",
+    "label": "Index Only",
+    "kind": "style",
+    "summary": "Broad ETFs only (SPY/QQQ/IWM). No single names, no crypto. Low turnover.",
+    "rthOnly": false,
+    "universe": [
+      "SPY",
+      "QQQ",
+      "IWM"
+    ]
+  },
+  "cash": 28.062,
+  "positions": [
+    {
+      "symbol": "SPY",
+      "qty": 0.7,
+      "avgCost": 705.29,
+      "costBasis": 493.703,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "QQQ",
+      "qty": 0.5,
+      "avgCost": 640.57,
+      "costBasis": 320.285,
+      "assetClass": "etf"
+    },
+    {
+      "symbol": "IWM",
+      "qty": 0.6,
+      "avgCost": 263.25,
+      "costBasis": 157.95,
+      "assetClass": "etf"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t001",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 0.7,
+      "price": 705.29,
+      "notional": 493.703,
+      "rationale": "Core S&P 500 beta — broad market sleeve",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    },
+    {
+      "id": "t002",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 0.5,
+      "price": 640.57,
+      "notional": 320.285,
+      "rationale": "Nasdaq-100 growth tilt within index-only mandate",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    },
+    {
+      "id": "t003",
+      "time": "2026-12-14T09:35:00Z",
+      "symbol": "IWM",
+      "side": "BUY",
+      "qty": 0.6,
+      "price": 263.25,
+      "notional": 157.95,
+      "rationale": "Small-cap diversification via Russell 2000 ETF",
+      "venue": "yahoo-last",
+      "mandateId": "index-only"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "label": "day-0 open",
+      "cash": 28.062,
+      "positionsMark": 971.938,
+      "nav": 1000,
+      "returnPct": 0,
+      "note": "Opening index ETF book at Fri close quotes (pre-RTH Monday)."
+    },
+    {
+      "date": "2026-12-14",
+      "label": "day-0 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 964.43,
+      "nav": 992.492,
+      "returnPct": -0.7508,
+      "note": "EOD/AH mark after RTH close + ORCL AMC print. Cadence RTH done; style already reacted to ORCL."
+    },
+    {
+      "date": "2026-12-15",
+      "label": "day-1 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 949.206,
+      "nav": 977.268,
+      "returnPct": -2.2732,
+      "note": "Day-1 14:00 PT mark. RTH risk-off (hotter core PPI / Fed hike angst / NVDA China-shipment suspension). ORCL +~10% on AI/cloud beat already booked prior session. No new style fills this pass."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "day-2 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 961.899,
+      "nav": 989.961,
+      "returnPct": -1.0039,
+      "note": "Day-2 14:00 PT mark. Cash close is the same tech relief rally already on the tape at 10am (QQQ/NVDA higher; dollar and January-hike odds still the backdrop). BTC bounced off the morning low to ~43947 but remains below the day-1 mark. No new material headline. No style fills."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "day-3 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 996.045,
+      "nav": 1024.107,
+      "returnPct": 2.4107,
+      "note": "Day-3 14:00 PT mark. Cash close is the same chip bounce already logged at 10am (Nasdaq +4.1%, NVDA 137.77). Micron beat after the close (rev $63.61B, adj EPS $39.93, Q2 guide about $68B) and the stock fell about 4-5% AH — priced in, MU outside every sleeve. BTC ~45910 is the same bounce zone as 10am. No style fills."
+    },
+    {
+      "date": "2026-12-18",
+      "label": "day-4 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1008.209,
+      "nav": 1036.271,
+      "returnPct": 3.6271,
+      "note": "Day-4 14:00 PT mark. Cash close is the same Friday rebound already logged at 10am (Nasdaq +1.92%, NVDA 141.22, TSLA 393.33). Micron still about -6% on the same sell-the-news; MU outside every sleeve. BTC ~45998 is back near the day-3 mark. No style fills."
+    },
+    {
+      "date": "2026-12-19",
+      "label": "day-5 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1008.209,
+      "nav": 1036.271,
+      "returnPct": 3.6271,
+      "note": "Day-5 14:00 PT mark. Weekend: US cash closed, equity marks are Friday's last quotes. Crypto live: BTC 47159, ETH 1560, SOL 60.37. Saturday bounce held after 6am/10am NO TRADE; short-covering, no new catalyst. No style fills."
+    },
+    {
+      "date": "2026-12-20",
+      "label": "day-6 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1008.209,
+      "nav": 1036.271,
+      "returnPct": 3.6271,
+      "note": "Day-6 14:00 PT mark. Sunday: US cash closed, equity marks are Friday's last quotes. CME futures still Friday last at 2:00 PM PT (reopen 3:00 PM PT). Crypto live: BTC 46378, ETH 1536, SOL 59.47. Saturday Hormuz four-tanker claim still unverified; Sunday IRGC two-tanker mine claim also unconfirmed. Confirmed Basra drone strike on SHT2/Ophelia 1 halted Iraqi pumping, but no public equity/oil quote to trade. No style fills."
+    },
+    {
+      "date": "2026-12-21",
+      "label": "day-7 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1011.585,
+      "nav": 1039.647,
+      "returnPct": 3.9647,
+      "note": "Day-7 14:00 PT mark. Cash close: SPY 731.48, QQQ 677.99, NVDA 141.44, TSLA 391.54, ORCL 120.98, GLD 331.29, TLT 79.98. House passed chip-export curbs 331-0; NVDA closed +0.16% vs Friday, so not a sell. IRGC blockade threat is the same Hormuz tape; no oil sleeve. Crypto live: BTC 44872, ETH 1475.97, SOL 57.60 vs day-6 46378/1536/59.47 — continuation of the fade already judged not a structural break at 6am/10am. No style fills. Cadence marks only (Mon RTH done, tip 49f6a42)."
+    },
+    {
+      "date": "2026-12-22",
+      "label": "day-8 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1004.033,
+      "nav": 1032.095,
+      "returnPct": 3.2095,
+      "note": "Day-8 14:00 PT mark. Cash close: SPY 728.70, QQQ 669.19, IWM 265.58, NVDA 134.93, TSLA 392.16, XLK 164.74, ORCL 118.06, GLD 329.68, TLT 79.88, SCHD 34.34, QYLD 16.89. Chip-export selloff already traded at 6am (momentum sold 1 NVDA at 134.1699); close NVDA -4.6% vs Monday is the same tape. S&P AA- and Conference Board 92.2 already logged at 10am. Huang chip-rental podcast and unsigned-bill veto talk did not reverse NVDA. Crypto live squeeze: BTC 47979.96, ETH 1548.45, SOL 61.15 vs day-7 44872/1475.97/57.60 — short covering, no confirmed catalyst; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Tue RTH done, fills 78/156/650, tip 5ec629f)."
+    },
+    {
+      "date": "2026-12-23",
+      "label": "day-9 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1012.8,
+      "nav": 1040.862,
+      "returnPct": 4.0862,
+      "note": "Day-9 14:00 PT mark. Cash close: SPY 734.44, QQQ 677.26, IWM 266.77, NVDA 140.81, TSLA 394.02, XLK 166.81, ORCL 117.82, GLD 331.31, TLT 79.89, SCHD 34.51, QYLD 17.02. NVDA +4.4% vs Tuesday recouped most of the chip-export selloff; Trump still has not signed S.6088. Bessent/Greer 6-month Busan truce extension landed after the cash close. Momentum stays flat NVDA and does not rebuy. Crypto live: BTC 46934.83, ETH 1519.41, SOL 58.88 vs day-8 47979.96/1548.45/61.15 — still the PCE giveback, sleeves already hold the coins. No new style fills this pass. Cadence marks only (Wed RTH done, fills 78/156/650, tip 3ce3c89)."
+    },
+    {
+      "date": "2026-12-24",
+      "label": "day-10 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1019.423,
+      "nav": 1047.485,
+      "returnPct": 4.7485,
+      "note": "Day-10 14:00 PT mark. Christmas Eve early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. S&P +0.71% to 7430.93, Nasdaq +0.63% to 25187.15. Trump said he will sign S.6088 and will not veto; bill still unsigned. NVDA closed +0.72% then ~140.86 AH; momentum stays flat NVDA and does not rebuy. Crypto live: BTC 48574.28, ETH 1548.24, SOL 60.40 vs day-9 46934.83/1519.41/58.88 — bounce held after a fade from the 10am ~49514 print; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Thu RTH done, fills 42/84/350, tip 60bcf50)."
+    },
+    {
+      "date": "2026-12-25",
+      "label": "day-11 14:00 PT mark",
+      "cash": 28.062,
+      "positionsMark": 1019.423,
+      "nav": 1047.485,
+      "returnPct": 4.7485,
+      "note": "Day-11 14:00 PT mark. Christmas Day: US cash shut; equity marks are Thursday's early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. S.6088 still unsigned. Crypto live: BTC 49767.92, ETH 1585.4, SOL 61.18 vs day-10 48574.28/1548.24/60.40 — recovered from the 10am fade after tagging ~$50.6k-$50.9k; sleeves already hold the coins. No new style fills this pass. Cadence not run (holiday; Friday fills 0)."
+    }
+  ]
+}
