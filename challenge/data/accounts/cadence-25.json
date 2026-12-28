@@ -19206,6 +19206,15 @@
       "nav": 1052.1601,
       "returnPct": 5.216,
       "note": "Day-13 14:00 PT mark. Sunday: US cash shut; equity marks are Thursday's early close: SPY 740.23, QQQ 680.84, IWM 268.07, NVDA 141.83, TSLA 393.52, XLK 167.56, ORCL 120.04, GLD 332.44, TLT 79.67, SCHD 34.82, QYLD 17.08. Trump said he will not sign S.6088 but will allow it to become law without a veto; Congress.gov still Presented Dec 21. Crypto live: BTC 49627.02, ETH 1584.49, SOL 60.24 vs day-12 49208.69/1573.21/59.94 — modest bounce after Sunday's $50k tags; sleeves already hold the coins. No new style fills this pass. Cadence not run (weekend; Sunday fills 0)."
+    },
+    {
+      "date": "2026-12-28",
+      "label": "day-14 14:00 PT mark",
+      "cash": 5.3643,
+      "positionsMark": 1044.4662,
+      "nav": 1049.8305,
+      "returnPct": 4.9831,
+      "note": "Day-14 14:00 PT mark. Monday cash close: SPY 738.58, QQQ 678.67, IWM 267.21, NVDA 141.85, TSLA 385.83, XLK 167.34, ORCL 117.71, GLD 329.02, TLT 79.67, SCHD 34.93, QYLD 17.09. S&P −0.16% to 7418.97, Nasdaq −0.38% to 25090.63. NVDA recovered from an early ~−2% dip and closed +0.01%. S.6088 still unsigned; Congress.gov still Presented Dec 21; White House posted two House bills signed Dec 28, not S.6088. Crypto live: BTC 48590.15, ETH 1554.04, SOL 59.17 vs day-13 49627.02/1584.49/60.24 — faded after the Cuba strike and stayed near $48.6k; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Mon RTH done, fills 183/156/828, tip 4969d8f)."
     }
   ]
 }
