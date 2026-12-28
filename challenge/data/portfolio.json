@@ -1,0 +1,6 @@
+{
+  "_migrated": true,
+  "message": "Single-portfolio file retired. Use data/accounts/<id>.json. Baseline holds the original book.",
+  "baseline": "accounts/baseline.json",
+  "fund": "fund.json"
+}
