@@ -229,6 +229,15 @@
       "nav": 1041.7594,
       "returnPct": 4.1759,
       "note": "Day-14 14:00 PT mark. Monday cash close: SPY 738.58, QQQ 678.67, IWM 267.21, NVDA 141.85, TSLA 385.83, XLK 167.34, ORCL 117.71, GLD 329.02, TLT 79.67, SCHD 34.93, QYLD 17.09. S&P −0.16% to 7418.97, Nasdaq −0.38% to 25090.63. NVDA recovered from an early ~−2% dip and closed +0.01%. S.6088 still unsigned; Congress.gov still Presented Dec 21; White House posted two House bills signed Dec 28, not S.6088. Crypto live: BTC 48590.15, ETH 1554.04, SOL 59.17 vs day-13 49627.02/1584.49/60.24 — faded after the Cuba strike and stayed near $48.6k; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Mon RTH done, fills 183/156/828, tip 4969d8f)."
+    },
+    {
+      "date": "2026-12-29",
+      "label": "day-15 14:00 PT mark",
+      "cash": 67.5399,
+      "positionsMark": 966.5047,
+      "nav": 1034.0446,
+      "returnPct": 3.4045,
+      "note": "Day-15 14:00 PT mark. Tuesday cash close: SPY 736.27, QQQ 674.72, IWM 266.58, NVDA 140.11, TSLA 384.24, XLK 166.3, ORCL 115.26, GLD 324.24, TLT 79.45, SCHD 34.97, QYLD 17.05. S&P −0.34% to 7393.40, Nasdaq −0.61% to 24936.33. NVDA −1.23% vs Monday 141.85 on the same AI/chip and higher-yield tape already judged at 6am/10am. S.6088 still unsigned; Congress.gov still Presented Dec 21; White House still lists H.R. 8481 and H.R. 9237 signed Dec 28, not S.6088. Crypto live: BTC 48086.47, ETH 1538.7, SOL 59.3 vs day-14 48590.15/1554.04/59.17 — modest fade; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Tue RTH done, fills 196/156/824, tip ce212fa)."
     }
   ]
 }
