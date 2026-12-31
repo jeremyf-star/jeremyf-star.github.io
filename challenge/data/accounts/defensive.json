@@ -267,6 +267,15 @@
       "nav": 974.23,
       "returnPct": -2.577,
       "note": "Day-16 14:00 PT mark. Wednesday cash close: SPY 729.61, QQQ 669.63, IWM 262.45, NVDA 136.67, TSLA 387.54, XLK 165.25, ORCL 113.42, GLD 322.23, TLT 79.17, SCHD 34.71, QYLD 16.53. S&P −0.84% to 7331.44, Nasdaq −0.83% to 24729.82. NVDA −2.46% vs Tuesday 140.11 on the same AI/chip tape already judged at the late 10am sweep; Fed December minutes hawkish. S.6088 still unsigned and not yet law; Congress.gov still Presented Dec 21; White House Dec 30 list of 103 signed bills does not include S.6088. Crypto live: BTC 48779.74, ETH 1565.74, SOL 59.00 vs day-15 48086.47/1538.70/59.30 — modest bounce; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Wed RTH done, fills 187/156/810, tip 68a49ac)."
+    },
+    {
+      "date": "2026-12-31",
+      "label": "day-17 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 960.31,
+      "nav": 971.66,
+      "returnPct": -2.834,
+      "note": "Day-17 14:00 PT mark. Thursday cash close: SPY 723.41, QQQ 662.52, IWM 259.94, NVDA 134.85, TSLA 389.99, XLK 162.99, ORCL 111.04, GLD 326.88, TLT 77.79, SCHD 34.52, QYLD 16.45. S&P −0.90% to 7265.61, Nasdaq −0.96% to 24493.17. Fourth straight down day on Iran-strike oil, higher yields, and AI worry. NVDA −1.33% vs Wednesday 136.67, near the Dec 22 sell 134.1699; momentum stays flat NVDA and does not rebuy. S.6088 still unsigned and not yet law; Congress.gov still Presented Dec 21; White House Dec 31 list of 7 bills signed Dec 30 does not include S.6088; coverage still treats enactment as Jan 1 without a signature. Friday Jan 1 is a market holiday. Crypto live: BTC 49391.51, ETH 1596.39, SOL 59.90 vs day-16 48779.74/1565.74/59.00 — modest bounce; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Thu RTH done, fills 182/156/823, tip 52a149c)."
     }
   ]
 }
