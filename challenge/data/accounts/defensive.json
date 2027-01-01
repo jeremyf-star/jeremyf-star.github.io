@@ -276,6 +276,15 @@
       "nav": 971.66,
       "returnPct": -2.834,
       "note": "Day-17 14:00 PT mark. Thursday cash close: SPY 723.41, QQQ 662.52, IWM 259.94, NVDA 134.85, TSLA 389.99, XLK 162.99, ORCL 111.04, GLD 326.88, TLT 77.79, SCHD 34.52, QYLD 16.45. S&P −0.90% to 7265.61, Nasdaq −0.96% to 24493.17. Fourth straight down day on Iran-strike oil, higher yields, and AI worry. NVDA −1.33% vs Wednesday 136.67, near the Dec 22 sell 134.1699; momentum stays flat NVDA and does not rebuy. S.6088 still unsigned and not yet law; Congress.gov still Presented Dec 21; White House Dec 31 list of 7 bills signed Dec 30 does not include S.6088; coverage still treats enactment as Jan 1 without a signature. Friday Jan 1 is a market holiday. Crypto live: BTC 49391.51, ETH 1596.39, SOL 59.90 vs day-16 48779.74/1565.74/59.00 — modest bounce; sleeves already hold the coins. No new style fills this pass. Cadence marks only (Thu RTH done, fills 182/156/823, tip 52a149c)."
+    },
+    {
+      "date": "2027-01-01",
+      "label": "day-18 14:00 PT mark",
+      "cash": 11.35,
+      "positionsMark": 960.31,
+      "nav": 971.66,
+      "returnPct": -2.834,
+      "note": "Day-18 14:00 PT mark. Friday Jan 1 market holiday: NYSE/Nasdaq shut; equity marks are Thursday's cash close: SPY 723.41, QQQ 662.52, IWM 259.94, NVDA 134.85, TSLA 389.99, XLK 162.99, ORCL 111.04, GLD 326.88, TLT 77.79, SCHD 34.52, QYLD 16.45. No live US equity quote, so no equity fill. S.6088 still unsigned and not marked law; Congress.gov still Presented Dec 21 / To President; White House still lists 7 bills signed Dec 30, not S.6088. Some commentary treats Jan 1 as enactment day; official records have not marked Became Law. Crypto live: BTC 47778.05, ETH 1568.35, SOL 59.37 vs day-17 49391.51/1596.39/59.90 \u2014 holiday fade under $50k toward the week's $47.7k\u2013$48k support; sleeves already hold the coins. No new style fills this pass. Cadence not run (holiday; Friday fills 0; ledgers 2143/2053/10085)."
     }
   ]
 }
